@@ -1,106 +1,58 @@
-# Descoberta Dinâmica de Topologia e Roteamento OSPF / ECMP com Ryu, Mininet e NetworkX
+# Trabalho SDN — Parte 2: Roteamento Dinâmico (OSPF/ECMP), Tolerância a Falhas e Análise de Desempenho
 
-Este projeto implementa uma solução completa de Redes Definidas por Software (SDN) com o controlador **Ryu** (OpenFlow 1.3), **NetworkX** (`nx.DiGraph`) e **Mininet**, contemplando:
-
-1. **Descoberta Dinâmica de Topologia em Tempo de Execução:** Mapeamento reativo de switches e enlaces direcionados via LLDP (`EventSwitchEnter`, `EventSwitchLeave`, `EventLinkAdd`, `EventLinkDelete`) e descoberta de hosts na borda via *Gratuitous ARP* / `PacketIn`.
-2. **Roteamento OSPF e ECMP:**
-   - **OSPF:** Cálculo do menor caminho via `nx.shortest_path()`.
-   - **ECMP (*Equal-Cost Multi-Path*):** Obtenção de todos os caminhos de custo mínimo via `nx.all_shortest_paths()` e seleção determinística por função de dispersão (`get_route_ecmp(switch_in, switch_out, paths)`).
-3. **Convergência Dinâmica a Falhas:** Detecção imediata de queda de enlaces (`EventLinkDelete`) ou saída de switches (`EventSwitchLeave`), invalidação automática dos fluxos afetados (`OFPFlowMod`) e recálculo de rotas alternativas em tempo real.
-4. **Script Mininet Unificado (`fctmain.py`):** Instanciação parametrizada das topologias **Torus 3x3** (`torus`) e **Spine-Leaf** (`spineleaf`), desabilitação explícita de IPv6, aquecimento via `net.pingAll()` e manutenção da CLI interativa (`CLI(net)`).
+Solução enxuta e didática em **SDN** usando **Ryu (OpenFlow 1.3)**, **NetworkX**, **Mininet**, **Iperf**, **Bwm-ng** e **Matplotlib** para os Experimentos 1 (FCT) e 2 (Reação a Falhas) nas topologias **Torus 3x3** e **Spine-Leaf**.
 
 ---
 
-## Estrutura do Projeto
+## Estrutura do Projeto (4 scripts principais)
 
-- `topo_discover.py`: Aplicação do controlador Ryu (OpenFlow 1.3) que mantém o grafo direcionado `nx.DiGraph()`, calcula rotas via **OSPF** ou **ECMP**, instala regras `OFPFlowMod` ao longo do caminho e trata reconvergência dinâmica em falhas de enlaces.
-- `fctmain.py`: Script Mininet unificado que recebe `--topology {torus,spineleaf}` e `--routing {ospf,ecmp}`, desabilita IPv6 nos nós, sincroniza LLDP/ARP, executa `net.pingAll()` e abre a `CLI(net)` interativa.
-- `topologia.py`: Script Mininet para leitura de topologias arbitrárias em formato de lista de arestas (`topo_*.txt`).
-- `topo_torus.txt` / `topo_spineleaf.txt` / `topo_triangle.txt` / `topo_someloops.txt`: Arquivos de listas de arestas das topologias.
-- `install.sh` e `requirements.txt`: Scripts para configuração automatizada das dependências de sistema e ambiente virtual Python 3.9 (`.venv`).
+- `topo_discover.py`: Controlador Ryu OpenFlow 1.3 com grafo direcionado `nx.DiGraph`, roteamento **OSPF** (`nx.shortest_path`) e **ECMP** (`nx.all_shortest_paths` + `get_route_ecmp`), `find_route()`, `install_path()`, `add_flow()` e tolerância imediata a falhas via `EventOFPPortStatus` + `OFPFC_DELETE`.
+- `topologies.py`: Definições das topologias **Torus 3x3** (`torus`) e **Spine-Leaf** (`spineleaf`).
+- `fctmain.py`: Script Mininet unificado que recebe `--topology`, `--routing` e `--exp`, executa IPv6 off, `pingAll()`, monitoramento `bwm-ng`, estresse `iperf` todos-para-todos (5MB em enlaces de 10 Mbps), queda de enlace no Experimento 2 (`s4-s5` no Torus; `s3-s1` no Spine-Leaf) e salva o FCT em `logs/fct_results.csv`.
+- `plot_results.py`: Gera os 8 gráficos de linha **Vazão vs. Tempo** por switch (marcando o instante da falha no Exp 2) e o gráfico de barras **Comparação de FCT (Exp 1)** em `graficos/`.
+- `run_test_battery.sh`: Executa automaticamente todas as 8 combinações (2 topologias × 2 métodos × 2 experimentos) e chama `plot_results.py` ao final.
+- `install.sh` / `requirements.txt`: Instalação das dependências de sistema (`mininet`, `openvswitch`, `iperf`, `bwm-ng`) e ambiente virtual Python 3.9 (`.venv`).
 
 ---
 
-## 1. Configuração e Instalação
-
-Na raiz do projeto (`/home/administrador/projeto/sdn/Redes---Trabalho-SDN-1`), execute:
+## 1. Instalação
 
 ```bash
-chmod +x install.sh
+chmod +x install.sh run_test_battery.sh
 ./install.sh
 ```
 
 ---
 
-## 2. Fluxo de Execução Integrado (`topo_discover.py` + `fctmain.py`)
+## 2. Execução Individual (2 Terminais)
 
-Abra **dois terminais** na pasta do projeto:
-
-### Passo 1: Iniciar o Controlador Ryu (Terminal 1)
-
-Ative o ambiente virtual `.venv` e inicie o controlador informando o algoritmo desejado (`--routing ospf` ou `--routing ecmp`):
-
+**Terminal 1 — Controlador Ryu:**
 ```bash
 source .venv/bin/activate
-
-# Executar com OSPF:
-python3 topo_discover.py --routing ospf
-
-# OU executar com ECMP:
-python3 topo_discover.py --routing ecmp
+python3 topo_discover.py --routing ecmp   # ou ospf
 ```
 
-*(Alternativamente, você também pode invocar diretamente via `ryu-manager`:)*
+**Terminal 2 — Mininet (`fctmain.py`):**
 ```bash
-ryu-manager --observe-links --user-flags topo_discover.py --routing ecmp topo_discover.py
-```
+# Experimento 1 (FCT Clássico)
+sudo python3 fctmain.py --topology torus --routing ecmp --exp 1
+sudo python3 fctmain.py --topology spineleaf --routing ospf --exp 1
 
-### Passo 2: Iniciar a Topologia no Mininet com `fctmain.py` (Terminal 2)
-
-No segundo terminal, execute o `fctmain.py` com `sudo` combinando `--topology` (`torus` ou `spineleaf`) e `--routing` (`ospf` ou `ecmp`):
-
-#### Cenário 1: Topologia Malha 2D (`torus` 3x3)
-9 switches (`s1` a `s9`) e 9 hosts (`h1` a `h9`) com fechamento em anel horizontal e vertical:
-```bash
-sudo python3 fctmain.py --topology torus --routing ospf
-# ou:
-sudo python3 fctmain.py --topology torus --routing ecmp
-```
-
-#### Cenário 2: Topologia Datacenter (`spineleaf`)
-2 switches Spine (`s1`, `s2`), 6 switches Leaf (`s3` a `s8`) e 8 hosts (`h1` a `h8`) em topologia bipartida completa entre Leafs e Spines:
-```bash
-sudo python3 fctmain.py --topology spineleaf --routing ospf
-# ou:
-sudo python3 fctmain.py --topology spineleaf --routing ecmp
+# Experimento 2 (Reação a Falhas)
+sudo python3 fctmain.py --topology torus --routing ecmp --exp 2
+sudo python3 fctmain.py --topology spineleaf --routing ospf --exp 2
 ```
 
 ---
 
-## 3. Testes Interativos na CLI do Mininet e Simulação de Falhas
+## 3. Bateria Completa (8 Cenários + Gráficos)
 
-Após o `net.pingAll()` inicial de aquecimento, o `fctmain.py` permanecerá aberto no prompt `mininet>`.
-
-### Testes na Topologia Torus 3x3
-```text
-mininet> h4 ping -c 4 h5
-mininet> link s4 s5 down
-mininet> h4 ping -c 4 h5
-mininet> link s4 s5 up
-```
-No terminal do controlador Ryu, você observará o evento `[FALHA DE ENLACE]`, a limpeza das regras antigas e a instalação imediata do novo caminho desviando do enlace `(s4, s5)`.
-
-### Testes na Topologia Spine-Leaf
-```text
-mininet> h3 ping -c 4 h4
-mininet> link s3 s1 down
-mininet> h3 ping -c 4 h4
-mininet> link s3 s1 up
-```
-Quando o enlace entre o Leaf `s3` e o Spine `s1` cai, o controlador Ryu recalcula automaticamente a rota utilizando o Spine `s2` (`s3 -> s2 -> s4`).
-
-### Encerrando e Limpando o Ambiente
-Para sair da CLI do Mininet, digite `exit` (que invocará `net.stop()`). Caso necessário limpar estados residuais do Open vSwitch:
 ```bash
-sudo mn -c
+./run_test_battery.sh
+```
+
+Para regerar apenas os gráficos a partir de `logs/`:
+```bash
+source .venv/bin/activate
+python3 plot_results.py
 ```
