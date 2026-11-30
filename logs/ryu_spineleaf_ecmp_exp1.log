@@ -1,0 +1,264 @@
+loading app /home/ualaci/Documents/Git/Tarefa-2-SDN/topo_discover.py
+loading app ryu.controller.ofp_handler
+loading app ryu.topology.switches
+loading app ryu.controller.ofp_handler
+instantiating app /home/ualaci/Documents/Git/Tarefa-2-SDN/topo_discover.py of TopoDiscover
+Controlador iniciado | Algoritmo: ECMP
+instantiating app ryu.controller.ofp_handler of OFPHandler
+instantiating app ryu.topology.switches of Switches
+Topologia atualizada: 1 switches | 0 enlaces
+Topologia atualizada: 2 switches | 0 enlaces
+Topologia atualizada: 3 switches | 0 enlaces
+Topologia atualizada: 3 switches | 2 enlaces
+Topologia atualizada: 3 switches | 2 enlaces
+Topologia atualizada: 3 switches | 4 enlaces
+Topologia atualizada: 3 switches | 4 enlaces
+Topologia atualizada: 4 switches | 4 enlaces
+Topologia atualizada: 4 switches | 6 enlaces
+Topologia atualizada: 4 switches | 8 enlaces
+Topologia atualizada: 4 switches | 8 enlaces
+Topologia atualizada: 4 switches | 8 enlaces
+Topologia atualizada: 5 switches | 8 enlaces
+Topologia atualizada: 5 switches | 10 enlaces
+Topologia atualizada: 5 switches | 12 enlaces
+Topologia atualizada: 5 switches | 12 enlaces
+Topologia atualizada: 5 switches | 12 enlaces
+Topologia atualizada: 6 switches | 12 enlaces
+Topologia atualizada: 6 switches | 14 enlaces
+Topologia atualizada: 6 switches | 16 enlaces
+Topologia atualizada: 6 switches | 16 enlaces
+Topologia atualizada: 6 switches | 16 enlaces
+Topologia atualizada: 7 switches | 16 enlaces
+Topologia atualizada: 7 switches | 18 enlaces
+Topologia atualizada: 7 switches | 19 enlaces
+Topologia atualizada: 7 switches | 20 enlaces
+Topologia atualizada: 7 switches | 20 enlaces
+Topologia atualizada: 8 switches | 20 enlaces
+Topologia atualizada: 8 switches | 22 enlaces
+Topologia atualizada: 8 switches | 24 enlaces
+Topologia atualizada: 8 switches | 24 enlaces
+Topologia atualizada: 8 switches | 24 enlaces
+Host descoberto: 10.0.0.3 (00:00:00:00:00:03) -> s3:1
+=== TOPOLOGIA (ECMP) | Switches: [1, 2, 3, 4, 5, 6, 7, 8] | Enlaces: 24 | Hosts: 1 ===
+  Enlace: s1:1 -> s3:2
+  Enlace: s1:2 -> s4:2
+  Enlace: s1:3 -> s5:2
+  Enlace: s1:4 -> s6:2
+  Enlace: s1:5 -> s7:2
+  Enlace: s1:6 -> s8:2
+  Enlace: s2:1 -> s3:3
+  Enlace: s2:2 -> s4:3
+  Enlace: s2:3 -> s5:3
+  Enlace: s2:4 -> s6:3
+  Enlace: s2:5 -> s7:3
+  Enlace: s2:6 -> s8:3
+  Enlace: s3:2 -> s1:1
+  Enlace: s3:3 -> s2:1
+  Enlace: s4:2 -> s1:2
+  Enlace: s4:3 -> s2:2
+  Enlace: s5:2 -> s1:3
+  Enlace: s5:3 -> s2:3
+  Enlace: s6:2 -> s1:4
+  Enlace: s6:3 -> s2:4
+  Enlace: s7:2 -> s1:5
+  Enlace: s7:3 -> s2:5
+  Enlace: s8:2 -> s1:6
+  Enlace: s8:3 -> s2:6
+  Host 10.0.0.3 (00:00:00:00:00:03) -> s3:1
+Host descoberto: 10.0.0.4 (00:00:00:00:00:04) -> s4:1
+=== TOPOLOGIA (ECMP) | Switches: [1, 2, 3, 4, 5, 6, 7, 8] | Enlaces: 24 | Hosts: 2 ===
+  Enlace: s1:1 -> s3:2
+  Enlace: s1:2 -> s4:2
+  Enlace: s1:3 -> s5:2
+  Enlace: s1:4 -> s6:2
+  Enlace: s1:5 -> s7:2
+  Enlace: s1:6 -> s8:2
+  Enlace: s2:1 -> s3:3
+  Enlace: s2:2 -> s4:3
+  Enlace: s2:3 -> s5:3
+  Enlace: s2:4 -> s6:3
+  Enlace: s2:5 -> s7:3
+  Enlace: s2:6 -> s8:3
+  Enlace: s3:2 -> s1:1
+  Enlace: s3:3 -> s2:1
+  Enlace: s4:2 -> s1:2
+  Enlace: s4:3 -> s2:2
+  Enlace: s5:2 -> s1:3
+  Enlace: s5:3 -> s2:3
+  Enlace: s6:2 -> s1:4
+  Enlace: s6:3 -> s2:4
+  Enlace: s7:2 -> s1:5
+  Enlace: s7:3 -> s2:5
+  Enlace: s8:2 -> s1:6
+  Enlace: s8:3 -> s2:6
+  Host 10.0.0.3 (00:00:00:00:00:03) -> s3:1
+  Host 10.0.0.4 (00:00:00:00:00:04) -> s4:1
+Host descoberto: 10.0.0.5 (00:00:00:00:00:05) -> s5:1
+=== TOPOLOGIA (ECMP) | Switches: [1, 2, 3, 4, 5, 6, 7, 8] | Enlaces: 24 | Hosts: 3 ===
+  Enlace: s1:1 -> s3:2
+  Enlace: s1:2 -> s4:2
+  Enlace: s1:3 -> s5:2
+  Enlace: s1:4 -> s6:2
+  Enlace: s1:5 -> s7:2
+  Enlace: s1:6 -> s8:2
+  Enlace: s2:1 -> s3:3
+  Enlace: s2:2 -> s4:3
+  Enlace: s2:3 -> s5:3
+  Enlace: s2:4 -> s6:3
+  Enlace: s2:5 -> s7:3
+  Enlace: s2:6 -> s8:3
+  Enlace: s3:2 -> s1:1
+  Enlace: s3:3 -> s2:1
+  Enlace: s4:2 -> s1:2
+  Enlace: s4:3 -> s2:2
+  Enlace: s5:2 -> s1:3
+  Enlace: s5:3 -> s2:3
+  Enlace: s6:2 -> s1:4
+  Enlace: s6:3 -> s2:4
+  Enlace: s7:2 -> s1:5
+  Enlace: s7:3 -> s2:5
+  Enlace: s8:2 -> s1:6
+  Enlace: s8:3 -> s2:6
+  Host 10.0.0.3 (00:00:00:00:00:03) -> s3:1
+  Host 10.0.0.4 (00:00:00:00:00:04) -> s4:1
+  Host 10.0.0.5 (00:00:00:00:00:05) -> s5:1
+Host descoberto: 10.0.0.6 (00:00:00:00:00:06) -> s6:1
+=== TOPOLOGIA (ECMP) | Switches: [1, 2, 3, 4, 5, 6, 7, 8] | Enlaces: 24 | Hosts: 4 ===
+  Enlace: s1:1 -> s3:2
+  Enlace: s1:2 -> s4:2
+  Enlace: s1:3 -> s5:2
+  Enlace: s1:4 -> s6:2
+  Enlace: s1:5 -> s7:2
+  Enlace: s1:6 -> s8:2
+  Enlace: s2:1 -> s3:3
+  Enlace: s2:2 -> s4:3
+  Enlace: s2:3 -> s5:3
+  Enlace: s2:4 -> s6:3
+  Enlace: s2:5 -> s7:3
+  Enlace: s2:6 -> s8:3
+  Enlace: s3:2 -> s1:1
+  Enlace: s3:3 -> s2:1
+  Enlace: s4:2 -> s1:2
+  Enlace: s4:3 -> s2:2
+  Enlace: s5:2 -> s1:3
+  Enlace: s5:3 -> s2:3
+  Enlace: s6:2 -> s1:4
+  Enlace: s6:3 -> s2:4
+  Enlace: s7:2 -> s1:5
+  Enlace: s7:3 -> s2:5
+  Enlace: s8:2 -> s1:6
+  Enlace: s8:3 -> s2:6
+  Host 10.0.0.3 (00:00:00:00:00:03) -> s3:1
+  Host 10.0.0.4 (00:00:00:00:00:04) -> s4:1
+  Host 10.0.0.5 (00:00:00:00:00:05) -> s5:1
+  Host 10.0.0.6 (00:00:00:00:00:06) -> s6:1
+Host descoberto: 10.0.0.7 (00:00:00:00:00:07) -> s7:1
+=== TOPOLOGIA (ECMP) | Switches: [1, 2, 3, 4, 5, 6, 7, 8] | Enlaces: 24 | Hosts: 5 ===
+  Enlace: s1:1 -> s3:2
+  Enlace: s1:2 -> s4:2
+  Enlace: s1:3 -> s5:2
+  Enlace: s1:4 -> s6:2
+  Enlace: s1:5 -> s7:2
+  Enlace: s1:6 -> s8:2
+  Enlace: s2:1 -> s3:3
+  Enlace: s2:2 -> s4:3
+  Enlace: s2:3 -> s5:3
+  Enlace: s2:4 -> s6:3
+  Enlace: s2:5 -> s7:3
+  Enlace: s2:6 -> s8:3
+  Enlace: s3:2 -> s1:1
+  Enlace: s3:3 -> s2:1
+  Enlace: s4:2 -> s1:2
+  Enlace: s4:3 -> s2:2
+  Enlace: s5:2 -> s1:3
+  Enlace: s5:3 -> s2:3
+  Enlace: s6:2 -> s1:4
+  Enlace: s6:3 -> s2:4
+  Enlace: s7:2 -> s1:5
+  Enlace: s7:3 -> s2:5
+  Enlace: s8:2 -> s1:6
+  Enlace: s8:3 -> s2:6
+  Host 10.0.0.3 (00:00:00:00:00:03) -> s3:1
+  Host 10.0.0.4 (00:00:00:00:00:04) -> s4:1
+  Host 10.0.0.5 (00:00:00:00:00:05) -> s5:1
+  Host 10.0.0.6 (00:00:00:00:00:06) -> s6:1
+  Host 10.0.0.7 (00:00:00:00:00:07) -> s7:1
+Host descoberto: 10.0.0.8 (00:00:00:00:00:08) -> s8:1
+=== TOPOLOGIA (ECMP) | Switches: [1, 2, 3, 4, 5, 6, 7, 8] | Enlaces: 24 | Hosts: 6 ===
+  Enlace: s1:1 -> s3:2
+  Enlace: s1:2 -> s4:2
+  Enlace: s1:3 -> s5:2
+  Enlace: s1:4 -> s6:2
+  Enlace: s1:5 -> s7:2
+  Enlace: s1:6 -> s8:2
+  Enlace: s2:1 -> s3:3
+  Enlace: s2:2 -> s4:3
+  Enlace: s2:3 -> s5:3
+  Enlace: s2:4 -> s6:3
+  Enlace: s2:5 -> s7:3
+  Enlace: s2:6 -> s8:3
+  Enlace: s3:2 -> s1:1
+  Enlace: s3:3 -> s2:1
+  Enlace: s4:2 -> s1:2
+  Enlace: s4:3 -> s2:2
+  Enlace: s5:2 -> s1:3
+  Enlace: s5:3 -> s2:3
+  Enlace: s6:2 -> s1:4
+  Enlace: s6:3 -> s2:4
+  Enlace: s7:2 -> s1:5
+  Enlace: s7:3 -> s2:5
+  Enlace: s8:2 -> s1:6
+  Enlace: s8:3 -> s2:6
+  Host 10.0.0.3 (00:00:00:00:00:03) -> s3:1
+  Host 10.0.0.4 (00:00:00:00:00:04) -> s4:1
+  Host 10.0.0.5 (00:00:00:00:00:05) -> s5:1
+  Host 10.0.0.6 (00:00:00:00:00:06) -> s6:1
+  Host 10.0.0.7 (00:00:00:00:00:07) -> s7:1
+  Host 10.0.0.8 (00:00:00:00:00:08) -> s8:1
+[ECMP] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s2 -> s4
+[ECMP] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s2 -> s4
+[ECMP] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s2 -> s3
+[ECMP] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s1 -> s5
+[ECMP] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s1 -> s5
+[ECMP] 10.0.0.5 -> 10.0.0.3 | Rota: s5 -> s1 -> s3
+[ECMP] 10.0.0.3 -> 10.0.0.6 | Rota: s3 -> s2 -> s6
+[ECMP] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s2 -> s3
+[ECMP] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[ECMP] 10.0.0.7 -> 10.0.0.3 | Rota: s7 -> s1 -> s3
+[ECMP] 10.0.0.3 -> 10.0.0.8 | Rota: s3 -> s2 -> s8
+[ECMP] 10.0.0.3 -> 10.0.0.8 | Rota: s3 -> s2 -> s8
+[ECMP] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[ECMP] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s2 -> s5
+[ECMP] 10.0.0.5 -> 10.0.0.4 | Rota: s5 -> s2 -> s4
+[ECMP] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s1 -> s6
+[ECMP] 10.0.0.6 -> 10.0.0.4 | Rota: s6 -> s1 -> s4
+[ECMP] 10.0.0.6 -> 10.0.0.4 | Rota: s6 -> s1 -> s4
+[ECMP] 10.0.0.4 -> 10.0.0.7 | Rota: s4 -> s2 -> s7
+[ECMP] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s2 -> s4
+[ECMP] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s1 -> s8
+[ECMP] 10.0.0.8 -> 10.0.0.4 | Rota: s8 -> s1 -> s4
+[ECMP] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s2 -> s6
+[ECMP] 10.0.0.6 -> 10.0.0.5 | Rota: s6 -> s2 -> s5
+[ECMP] 10.0.0.6 -> 10.0.0.5 | Rota: s6 -> s2 -> s5
+[ECMP] 10.0.0.5 -> 10.0.0.7 | Rota: s5 -> s1 -> s7
+[ECMP] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s1 -> s5
+[ECMP] 10.0.0.5 -> 10.0.0.8 | Rota: s5 -> s2 -> s8
+[ECMP] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s2 -> s5
+[ECMP] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s2 -> s7
+[ECMP] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s2 -> s7
+[ECMP] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s2 -> s6
+[ECMP] 10.0.0.6 -> 10.0.0.8 | Rota: s6 -> s1 -> s8
+[ECMP] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s1 -> s6
+[ECMP] 10.0.0.7 -> 10.0.0.8 | Rota: s7 -> s2 -> s8
+[ECMP] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s2 -> s7
+[FALHA] Enlace s1 <-> s3 caiu (porta 1). Limpando fluxos!
+[FALHA] Enlace s3 <-> s2 caiu (porta 3). Limpando fluxos!
+[FALHA] Enlace s1 <-> s4 caiu (porta 2). Limpando fluxos!
+[FALHA] Enlace s2 <-> s4 caiu (porta 2). Limpando fluxos!
+[FALHA] Enlace s1 <-> s5 caiu (porta 3). Limpando fluxos!
+[FALHA] Enlace s2 <-> s5 caiu (porta 3). Limpando fluxos!
+[FALHA] Enlace s6 <-> s1 caiu (porta 2). Limpando fluxos!
+[FALHA] Enlace s1 <-> s7 caiu (porta 5). Limpando fluxos!
+[FALHA] Enlace s2 <-> s7 caiu (porta 5). Limpando fluxos!
+[FALHA] Enlace s1 <-> s8 caiu (porta 6). Limpando fluxos!
+[FALHA] Enlace s8 <-> s2 caiu (porta 3). Limpando fluxos!

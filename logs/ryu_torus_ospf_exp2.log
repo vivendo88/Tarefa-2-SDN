@@ -1,0 +1,2697 @@
+loading app /home/ualaci/Documents/Git/Tarefa-2-SDN/topo_discover.py
+loading app ryu.controller.ofp_handler
+loading app ryu.topology.switches
+loading app ryu.controller.ofp_handler
+instantiating app /home/ualaci/Documents/Git/Tarefa-2-SDN/topo_discover.py of TopoDiscover
+Controlador iniciado | Algoritmo: OSPF
+instantiating app ryu.controller.ofp_handler of OFPHandler
+instantiating app ryu.topology.switches of Switches
+Topologia atualizada: 1 switches | 0 enlaces
+Topologia atualizada: 2 switches | 0 enlaces
+Topologia atualizada: 2 switches | 1 enlaces
+Topologia atualizada: 2 switches | 2 enlaces
+Topologia atualizada: 3 switches | 2 enlaces
+Topologia atualizada: 3 switches | 4 enlaces
+Topologia atualizada: 3 switches | 4 enlaces
+Topologia atualizada: 3 switches | 6 enlaces
+Topologia atualizada: 3 switches | 6 enlaces
+Topologia atualizada: 4 switches | 6 enlaces
+Topologia atualizada: 4 switches | 7 enlaces
+Topologia atualizada: 4 switches | 8 enlaces
+Topologia atualizada: 5 switches | 8 enlaces
+Topologia atualizada: 5 switches | 10 enlaces
+Topologia atualizada: 5 switches | 12 enlaces
+Topologia atualizada: 5 switches | 12 enlaces
+Topologia atualizada: 5 switches | 12 enlaces
+Topologia atualizada: 6 switches | 12 enlaces
+Topologia atualizada: 6 switches | 15 enlaces
+Topologia atualizada: 6 switches | 15 enlaces
+Topologia atualizada: 6 switches | 15 enlaces
+Topologia atualizada: 6 switches | 18 enlaces
+Topologia atualizada: 6 switches | 18 enlaces
+Topologia atualizada: 6 switches | 18 enlaces
+Topologia atualizada: 7 switches | 18 enlaces
+Topologia atualizada: 7 switches | 20 enlaces
+Topologia atualizada: 7 switches | 22 enlaces
+Topologia atualizada: 7 switches | 22 enlaces
+Topologia atualizada: 7 switches | 22 enlaces
+Topologia atualizada: 8 switches | 22 enlaces
+Topologia atualizada: 8 switches | 25 enlaces
+Topologia atualizada: 8 switches | 25 enlaces
+Topologia atualizada: 8 switches | 28 enlaces
+Topologia atualizada: 8 switches | 28 enlaces
+Topologia atualizada: 8 switches | 28 enlaces
+Topologia atualizada: 8 switches | 28 enlaces
+Topologia atualizada: 9 switches | 28 enlaces
+Topologia atualizada: 9 switches | 32 enlaces
+Topologia atualizada: 9 switches | 36 enlaces
+Topologia atualizada: 9 switches | 36 enlaces
+Topologia atualizada: 9 switches | 36 enlaces
+Topologia atualizada: 9 switches | 36 enlaces
+Topologia atualizada: 9 switches | 36 enlaces
+Topologia atualizada: 9 switches | 36 enlaces
+Topologia atualizada: 9 switches | 36 enlaces
+Host descoberto: 10.0.0.1 (00:00:00:00:00:01) -> s1:1
+=== TOPOLOGIA (OSPF) | Switches: [1, 2, 3, 4, 5, 6, 7, 8, 9] | Enlaces: 36 | Hosts: 1 ===
+  Enlace: s1:2 -> s2:2
+  Enlace: s1:3 -> s3:3
+  Enlace: s1:4 -> s4:4
+  Enlace: s1:5 -> s7:5
+  Enlace: s2:2 -> s1:2
+  Enlace: s2:3 -> s3:2
+  Enlace: s2:4 -> s5:4
+  Enlace: s2:5 -> s8:5
+  Enlace: s3:3 -> s1:3
+  Enlace: s3:2 -> s2:3
+  Enlace: s3:4 -> s6:4
+  Enlace: s3:5 -> s9:5
+  Enlace: s4:4 -> s1:4
+  Enlace: s4:2 -> s5:2
+  Enlace: s4:3 -> s6:3
+  Enlace: s4:5 -> s7:4
+  Enlace: s5:4 -> s2:4
+  Enlace: s5:2 -> s4:2
+  Enlace: s5:3 -> s6:2
+  Enlace: s5:5 -> s8:4
+  Enlace: s6:4 -> s3:4
+  Enlace: s6:3 -> s4:3
+  Enlace: s6:2 -> s5:3
+  Enlace: s6:5 -> s9:4
+  Enlace: s7:5 -> s1:5
+  Enlace: s7:4 -> s4:5
+  Enlace: s7:2 -> s8:2
+  Enlace: s7:3 -> s9:3
+  Enlace: s8:5 -> s2:5
+  Enlace: s8:4 -> s5:5
+  Enlace: s8:2 -> s7:2
+  Enlace: s8:3 -> s9:2
+  Enlace: s9:5 -> s3:5
+  Enlace: s9:4 -> s6:5
+  Enlace: s9:3 -> s7:3
+  Enlace: s9:2 -> s8:3
+  Host 10.0.0.1 (00:00:00:00:00:01) -> s1:1
+Host descoberto: 10.0.0.2 (00:00:00:00:00:02) -> s2:1
+=== TOPOLOGIA (OSPF) | Switches: [1, 2, 3, 4, 5, 6, 7, 8, 9] | Enlaces: 36 | Hosts: 2 ===
+  Enlace: s1:2 -> s2:2
+  Enlace: s1:3 -> s3:3
+  Enlace: s1:4 -> s4:4
+  Enlace: s1:5 -> s7:5
+  Enlace: s2:2 -> s1:2
+  Enlace: s2:3 -> s3:2
+  Enlace: s2:4 -> s5:4
+  Enlace: s2:5 -> s8:5
+  Enlace: s3:3 -> s1:3
+  Enlace: s3:2 -> s2:3
+  Enlace: s3:4 -> s6:4
+  Enlace: s3:5 -> s9:5
+  Enlace: s4:4 -> s1:4
+  Enlace: s4:2 -> s5:2
+  Enlace: s4:3 -> s6:3
+  Enlace: s4:5 -> s7:4
+  Enlace: s5:4 -> s2:4
+  Enlace: s5:2 -> s4:2
+  Enlace: s5:3 -> s6:2
+  Enlace: s5:5 -> s8:4
+  Enlace: s6:4 -> s3:4
+  Enlace: s6:3 -> s4:3
+  Enlace: s6:2 -> s5:3
+  Enlace: s6:5 -> s9:4
+  Enlace: s7:5 -> s1:5
+  Enlace: s7:4 -> s4:5
+  Enlace: s7:2 -> s8:2
+  Enlace: s7:3 -> s9:3
+  Enlace: s8:5 -> s2:5
+  Enlace: s8:4 -> s5:5
+  Enlace: s8:2 -> s7:2
+  Enlace: s8:3 -> s9:2
+  Enlace: s9:5 -> s3:5
+  Enlace: s9:4 -> s6:5
+  Enlace: s9:3 -> s7:3
+  Enlace: s9:2 -> s8:3
+  Host 10.0.0.1 (00:00:00:00:00:01) -> s1:1
+  Host 10.0.0.2 (00:00:00:00:00:02) -> s2:1
+Host descoberto: 10.0.0.3 (00:00:00:00:00:03) -> s3:1
+=== TOPOLOGIA (OSPF) | Switches: [1, 2, 3, 4, 5, 6, 7, 8, 9] | Enlaces: 36 | Hosts: 3 ===
+  Enlace: s1:2 -> s2:2
+  Enlace: s1:3 -> s3:3
+  Enlace: s1:4 -> s4:4
+  Enlace: s1:5 -> s7:5
+  Enlace: s2:2 -> s1:2
+  Enlace: s2:3 -> s3:2
+  Enlace: s2:4 -> s5:4
+  Enlace: s2:5 -> s8:5
+  Enlace: s3:3 -> s1:3
+  Enlace: s3:2 -> s2:3
+  Enlace: s3:4 -> s6:4
+  Enlace: s3:5 -> s9:5
+  Enlace: s4:4 -> s1:4
+  Enlace: s4:2 -> s5:2
+  Enlace: s4:3 -> s6:3
+  Enlace: s4:5 -> s7:4
+  Enlace: s5:4 -> s2:4
+  Enlace: s5:2 -> s4:2
+  Enlace: s5:3 -> s6:2
+  Enlace: s5:5 -> s8:4
+  Enlace: s6:4 -> s3:4
+  Enlace: s6:3 -> s4:3
+  Enlace: s6:2 -> s5:3
+  Enlace: s6:5 -> s9:4
+  Enlace: s7:5 -> s1:5
+  Enlace: s7:4 -> s4:5
+  Enlace: s7:2 -> s8:2
+  Enlace: s7:3 -> s9:3
+  Enlace: s8:5 -> s2:5
+  Enlace: s8:4 -> s5:5
+  Enlace: s8:2 -> s7:2
+  Enlace: s8:3 -> s9:2
+  Enlace: s9:5 -> s3:5
+  Enlace: s9:4 -> s6:5
+  Enlace: s9:3 -> s7:3
+  Enlace: s9:2 -> s8:3
+  Host 10.0.0.1 (00:00:00:00:00:01) -> s1:1
+  Host 10.0.0.2 (00:00:00:00:00:02) -> s2:1
+  Host 10.0.0.3 (00:00:00:00:00:03) -> s3:1
+Host descoberto: 10.0.0.4 (00:00:00:00:00:04) -> s4:1
+=== TOPOLOGIA (OSPF) | Switches: [1, 2, 3, 4, 5, 6, 7, 8, 9] | Enlaces: 36 | Hosts: 4 ===
+  Enlace: s1:2 -> s2:2
+  Enlace: s1:3 -> s3:3
+  Enlace: s1:4 -> s4:4
+  Enlace: s1:5 -> s7:5
+  Enlace: s2:2 -> s1:2
+  Enlace: s2:3 -> s3:2
+  Enlace: s2:4 -> s5:4
+  Enlace: s2:5 -> s8:5
+  Enlace: s3:3 -> s1:3
+  Enlace: s3:2 -> s2:3
+  Enlace: s3:4 -> s6:4
+  Enlace: s3:5 -> s9:5
+  Enlace: s4:4 -> s1:4
+  Enlace: s4:2 -> s5:2
+  Enlace: s4:3 -> s6:3
+  Enlace: s4:5 -> s7:4
+  Enlace: s5:4 -> s2:4
+  Enlace: s5:2 -> s4:2
+  Enlace: s5:3 -> s6:2
+  Enlace: s5:5 -> s8:4
+  Enlace: s6:4 -> s3:4
+  Enlace: s6:3 -> s4:3
+  Enlace: s6:2 -> s5:3
+  Enlace: s6:5 -> s9:4
+  Enlace: s7:5 -> s1:5
+  Enlace: s7:4 -> s4:5
+  Enlace: s7:2 -> s8:2
+  Enlace: s7:3 -> s9:3
+  Enlace: s8:5 -> s2:5
+  Enlace: s8:4 -> s5:5
+  Enlace: s8:2 -> s7:2
+  Enlace: s8:3 -> s9:2
+  Enlace: s9:5 -> s3:5
+  Enlace: s9:4 -> s6:5
+  Enlace: s9:3 -> s7:3
+  Enlace: s9:2 -> s8:3
+  Host 10.0.0.1 (00:00:00:00:00:01) -> s1:1
+  Host 10.0.0.2 (00:00:00:00:00:02) -> s2:1
+  Host 10.0.0.3 (00:00:00:00:00:03) -> s3:1
+  Host 10.0.0.4 (00:00:00:00:00:04) -> s4:1
+Host descoberto: 10.0.0.5 (00:00:00:00:00:05) -> s5:1
+=== TOPOLOGIA (OSPF) | Switches: [1, 2, 3, 4, 5, 6, 7, 8, 9] | Enlaces: 36 | Hosts: 5 ===
+  Enlace: s1:2 -> s2:2
+  Enlace: s1:3 -> s3:3
+  Enlace: s1:4 -> s4:4
+  Enlace: s1:5 -> s7:5
+  Enlace: s2:2 -> s1:2
+  Enlace: s2:3 -> s3:2
+  Enlace: s2:4 -> s5:4
+  Enlace: s2:5 -> s8:5
+  Enlace: s3:3 -> s1:3
+  Enlace: s3:2 -> s2:3
+  Enlace: s3:4 -> s6:4
+  Enlace: s3:5 -> s9:5
+  Enlace: s4:4 -> s1:4
+  Enlace: s4:2 -> s5:2
+  Enlace: s4:3 -> s6:3
+  Enlace: s4:5 -> s7:4
+  Enlace: s5:4 -> s2:4
+  Enlace: s5:2 -> s4:2
+  Enlace: s5:3 -> s6:2
+  Enlace: s5:5 -> s8:4
+  Enlace: s6:4 -> s3:4
+  Enlace: s6:3 -> s4:3
+  Enlace: s6:2 -> s5:3
+  Enlace: s6:5 -> s9:4
+  Enlace: s7:5 -> s1:5
+  Enlace: s7:4 -> s4:5
+  Enlace: s7:2 -> s8:2
+  Enlace: s7:3 -> s9:3
+  Enlace: s8:5 -> s2:5
+  Enlace: s8:4 -> s5:5
+  Enlace: s8:2 -> s7:2
+  Enlace: s8:3 -> s9:2
+  Enlace: s9:5 -> s3:5
+  Enlace: s9:4 -> s6:5
+  Enlace: s9:3 -> s7:3
+  Enlace: s9:2 -> s8:3
+  Host 10.0.0.1 (00:00:00:00:00:01) -> s1:1
+  Host 10.0.0.2 (00:00:00:00:00:02) -> s2:1
+  Host 10.0.0.3 (00:00:00:00:00:03) -> s3:1
+  Host 10.0.0.4 (00:00:00:00:00:04) -> s4:1
+  Host 10.0.0.5 (00:00:00:00:00:05) -> s5:1
+Host descoberto: 10.0.0.6 (00:00:00:00:00:06) -> s6:1
+=== TOPOLOGIA (OSPF) | Switches: [1, 2, 3, 4, 5, 6, 7, 8, 9] | Enlaces: 36 | Hosts: 6 ===
+  Enlace: s1:2 -> s2:2
+  Enlace: s1:3 -> s3:3
+  Enlace: s1:4 -> s4:4
+  Enlace: s1:5 -> s7:5
+  Enlace: s2:2 -> s1:2
+  Enlace: s2:3 -> s3:2
+  Enlace: s2:4 -> s5:4
+  Enlace: s2:5 -> s8:5
+  Enlace: s3:3 -> s1:3
+  Enlace: s3:2 -> s2:3
+  Enlace: s3:4 -> s6:4
+  Enlace: s3:5 -> s9:5
+  Enlace: s4:4 -> s1:4
+  Enlace: s4:2 -> s5:2
+  Enlace: s4:3 -> s6:3
+  Enlace: s4:5 -> s7:4
+  Enlace: s5:4 -> s2:4
+  Enlace: s5:2 -> s4:2
+  Enlace: s5:3 -> s6:2
+  Enlace: s5:5 -> s8:4
+  Enlace: s6:4 -> s3:4
+  Enlace: s6:3 -> s4:3
+  Enlace: s6:2 -> s5:3
+  Enlace: s6:5 -> s9:4
+  Enlace: s7:5 -> s1:5
+  Enlace: s7:4 -> s4:5
+  Enlace: s7:2 -> s8:2
+  Enlace: s7:3 -> s9:3
+  Enlace: s8:5 -> s2:5
+  Enlace: s8:4 -> s5:5
+  Enlace: s8:2 -> s7:2
+  Enlace: s8:3 -> s9:2
+  Enlace: s9:5 -> s3:5
+  Enlace: s9:4 -> s6:5
+  Enlace: s9:3 -> s7:3
+  Enlace: s9:2 -> s8:3
+  Host 10.0.0.1 (00:00:00:00:00:01) -> s1:1
+  Host 10.0.0.2 (00:00:00:00:00:02) -> s2:1
+  Host 10.0.0.3 (00:00:00:00:00:03) -> s3:1
+  Host 10.0.0.4 (00:00:00:00:00:04) -> s4:1
+  Host 10.0.0.5 (00:00:00:00:00:05) -> s5:1
+  Host 10.0.0.6 (00:00:00:00:00:06) -> s6:1
+Host descoberto: 10.0.0.7 (00:00:00:00:00:07) -> s7:1
+=== TOPOLOGIA (OSPF) | Switches: [1, 2, 3, 4, 5, 6, 7, 8, 9] | Enlaces: 36 | Hosts: 7 ===
+  Enlace: s1:2 -> s2:2
+  Enlace: s1:3 -> s3:3
+  Enlace: s1:4 -> s4:4
+  Enlace: s1:5 -> s7:5
+  Enlace: s2:2 -> s1:2
+  Enlace: s2:3 -> s3:2
+  Enlace: s2:4 -> s5:4
+  Enlace: s2:5 -> s8:5
+  Enlace: s3:3 -> s1:3
+  Enlace: s3:2 -> s2:3
+  Enlace: s3:4 -> s6:4
+  Enlace: s3:5 -> s9:5
+  Enlace: s4:4 -> s1:4
+  Enlace: s4:2 -> s5:2
+  Enlace: s4:3 -> s6:3
+  Enlace: s4:5 -> s7:4
+  Enlace: s5:4 -> s2:4
+  Enlace: s5:2 -> s4:2
+  Enlace: s5:3 -> s6:2
+  Enlace: s5:5 -> s8:4
+  Enlace: s6:4 -> s3:4
+  Enlace: s6:3 -> s4:3
+  Enlace: s6:2 -> s5:3
+  Enlace: s6:5 -> s9:4
+  Enlace: s7:5 -> s1:5
+  Enlace: s7:4 -> s4:5
+  Enlace: s7:2 -> s8:2
+  Enlace: s7:3 -> s9:3
+  Enlace: s8:5 -> s2:5
+  Enlace: s8:4 -> s5:5
+  Enlace: s8:2 -> s7:2
+  Enlace: s8:3 -> s9:2
+  Enlace: s9:5 -> s3:5
+  Enlace: s9:4 -> s6:5
+  Enlace: s9:3 -> s7:3
+  Enlace: s9:2 -> s8:3
+  Host 10.0.0.1 (00:00:00:00:00:01) -> s1:1
+  Host 10.0.0.2 (00:00:00:00:00:02) -> s2:1
+  Host 10.0.0.3 (00:00:00:00:00:03) -> s3:1
+  Host 10.0.0.4 (00:00:00:00:00:04) -> s4:1
+  Host 10.0.0.5 (00:00:00:00:00:05) -> s5:1
+  Host 10.0.0.6 (00:00:00:00:00:06) -> s6:1
+  Host 10.0.0.7 (00:00:00:00:00:07) -> s7:1
+Host descoberto: 10.0.0.8 (00:00:00:00:00:08) -> s8:1
+=== TOPOLOGIA (OSPF) | Switches: [1, 2, 3, 4, 5, 6, 7, 8, 9] | Enlaces: 36 | Hosts: 8 ===
+  Enlace: s1:2 -> s2:2
+  Enlace: s1:3 -> s3:3
+  Enlace: s1:4 -> s4:4
+  Enlace: s1:5 -> s7:5
+  Enlace: s2:2 -> s1:2
+  Enlace: s2:3 -> s3:2
+  Enlace: s2:4 -> s5:4
+  Enlace: s2:5 -> s8:5
+  Enlace: s3:3 -> s1:3
+  Enlace: s3:2 -> s2:3
+  Enlace: s3:4 -> s6:4
+  Enlace: s3:5 -> s9:5
+  Enlace: s4:4 -> s1:4
+  Enlace: s4:2 -> s5:2
+  Enlace: s4:3 -> s6:3
+  Enlace: s4:5 -> s7:4
+  Enlace: s5:4 -> s2:4
+  Enlace: s5:2 -> s4:2
+  Enlace: s5:3 -> s6:2
+  Enlace: s5:5 -> s8:4
+  Enlace: s6:4 -> s3:4
+  Enlace: s6:3 -> s4:3
+  Enlace: s6:2 -> s5:3
+  Enlace: s6:5 -> s9:4
+  Enlace: s7:5 -> s1:5
+  Enlace: s7:4 -> s4:5
+  Enlace: s7:2 -> s8:2
+  Enlace: s7:3 -> s9:3
+  Enlace: s8:5 -> s2:5
+  Enlace: s8:4 -> s5:5
+  Enlace: s8:2 -> s7:2
+  Enlace: s8:3 -> s9:2
+  Enlace: s9:5 -> s3:5
+  Enlace: s9:4 -> s6:5
+  Enlace: s9:3 -> s7:3
+  Enlace: s9:2 -> s8:3
+  Host 10.0.0.1 (00:00:00:00:00:01) -> s1:1
+  Host 10.0.0.2 (00:00:00:00:00:02) -> s2:1
+  Host 10.0.0.3 (00:00:00:00:00:03) -> s3:1
+  Host 10.0.0.4 (00:00:00:00:00:04) -> s4:1
+  Host 10.0.0.5 (00:00:00:00:00:05) -> s5:1
+  Host 10.0.0.6 (00:00:00:00:00:06) -> s6:1
+  Host 10.0.0.7 (00:00:00:00:00:07) -> s7:1
+  Host 10.0.0.8 (00:00:00:00:00:08) -> s8:1
+Host descoberto: 10.0.0.9 (00:00:00:00:00:09) -> s9:1
+=== TOPOLOGIA (OSPF) | Switches: [1, 2, 3, 4, 5, 6, 7, 8, 9] | Enlaces: 36 | Hosts: 9 ===
+  Enlace: s1:2 -> s2:2
+  Enlace: s1:3 -> s3:3
+  Enlace: s1:4 -> s4:4
+  Enlace: s1:5 -> s7:5
+  Enlace: s2:2 -> s1:2
+  Enlace: s2:3 -> s3:2
+  Enlace: s2:4 -> s5:4
+  Enlace: s2:5 -> s8:5
+  Enlace: s3:3 -> s1:3
+  Enlace: s3:2 -> s2:3
+  Enlace: s3:4 -> s6:4
+  Enlace: s3:5 -> s9:5
+  Enlace: s4:4 -> s1:4
+  Enlace: s4:2 -> s5:2
+  Enlace: s4:3 -> s6:3
+  Enlace: s4:5 -> s7:4
+  Enlace: s5:4 -> s2:4
+  Enlace: s5:2 -> s4:2
+  Enlace: s5:3 -> s6:2
+  Enlace: s5:5 -> s8:4
+  Enlace: s6:4 -> s3:4
+  Enlace: s6:3 -> s4:3
+  Enlace: s6:2 -> s5:3
+  Enlace: s6:5 -> s9:4
+  Enlace: s7:5 -> s1:5
+  Enlace: s7:4 -> s4:5
+  Enlace: s7:2 -> s8:2
+  Enlace: s7:3 -> s9:3
+  Enlace: s8:5 -> s2:5
+  Enlace: s8:4 -> s5:5
+  Enlace: s8:2 -> s7:2
+  Enlace: s8:3 -> s9:2
+  Enlace: s9:5 -> s3:5
+  Enlace: s9:4 -> s6:5
+  Enlace: s9:3 -> s7:3
+  Enlace: s9:2 -> s8:3
+  Host 10.0.0.1 (00:00:00:00:00:01) -> s1:1
+  Host 10.0.0.2 (00:00:00:00:00:02) -> s2:1
+  Host 10.0.0.3 (00:00:00:00:00:03) -> s3:1
+  Host 10.0.0.4 (00:00:00:00:00:04) -> s4:1
+  Host 10.0.0.5 (00:00:00:00:00:05) -> s5:1
+  Host 10.0.0.6 (00:00:00:00:00:06) -> s6:1
+  Host 10.0.0.7 (00:00:00:00:00:07) -> s7:1
+  Host 10.0.0.8 (00:00:00:00:00:08) -> s8:1
+  Host 10.0.0.9 (00:00:00:00:00:09) -> s9:1
+[OSPF] 10.0.0.1 -> 10.0.0.2 | Rota: s1 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.1 -> 10.0.0.3 | Rota: s1 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.1 -> 10.0.0.5 | Rota: s1 -> s2 -> s5
+[OSPF] 10.0.0.5 -> 10.0.0.1 | Rota: s5 -> s2 -> s1
+[OSPF] 10.0.0.1 -> 10.0.0.6 | Rota: s1 -> s3 -> s6
+[OSPF] 10.0.0.6 -> 10.0.0.1 | Rota: s6 -> s3 -> s1
+[OSPF] 10.0.0.1 -> 10.0.0.7 | Rota: s1 -> s7
+[OSPF] 10.0.0.1 -> 10.0.0.7 | Rota: s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.1 -> 10.0.0.8 | Rota: s1 -> s2 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.1 -> 10.0.0.9 | Rota: s1 -> s3 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.1 | Rota: s9 -> s3 -> s1
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.2 | Rota: s3 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.4 | Rota: s2 -> s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.5 -> 10.0.0.2 | Rota: s5 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.6 -> 10.0.0.2 | Rota: s6 -> s3 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.2 | Rota: s8 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.2 | Rota: s9 -> s3 -> s2
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.5 -> 10.0.0.3 | Rota: s5 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.6 | Rota: s3 -> s6
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.3 | Rota: s7 -> s1 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.8 | Rota: s3 -> s2 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.9 | Rota: s3 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s5
+[OSPF] 10.0.0.5 -> 10.0.0.4 | Rota: s5 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s6
+[OSPF] 10.0.0.6 -> 10.0.0.4 | Rota: s6 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.7 | Rota: s4 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.4 | Rota: s8 -> s5 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.9 | Rota: s4 -> s6 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.6 -> 10.0.0.5 | Rota: s6 -> s5
+[OSPF] 10.0.0.6 -> 10.0.0.5 | Rota: s6 -> s5
+[OSPF] 10.0.0.5 -> 10.0.0.7 | Rota: s5 -> s4 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s4 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s4 -> s5
+[OSPF] 10.0.0.5 -> 10.0.0.8 | Rota: s5 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.5 -> 10.0.0.9 | Rota: s5 -> s6 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.5 | Rota: s9 -> s6 -> s5
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.6 -> 10.0.0.8 | Rota: s6 -> s5 -> s8
+[OSPF] 10.0.0.6 -> 10.0.0.8 | Rota: s6 -> s5 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.6 -> 10.0.0.9 | Rota: s6 -> s9
+[OSPF] 10.0.0.6 -> 10.0.0.9 | Rota: s6 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.8 | Rota: s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.9 | Rota: s8 -> s9
+[OSPF] 10.0.0.8 -> 10.0.0.9 | Rota: s8 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.4 | Rota: s8 -> s7 -> s4
+[OSPF] 10.0.0.8 -> 10.0.0.9 | Rota: s8 -> s9
+[OSPF] 10.0.0.8 -> 10.0.0.2 | Rota: s8 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.2 | Rota: s8 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.9 | Rota: s8 -> s9
+[OSPF] 10.0.0.8 -> 10.0.0.9 | Rota: s8 -> s9
+[OSPF] 10.0.0.3 -> 10.0.0.2 | Rota: s3 -> s2
+[OSPF] 10.0.0.3 -> 10.0.0.2 | Rota: s3 -> s2
+[OSPF] 10.0.0.3 -> 10.0.0.2 | Rota: s3 -> s2
+[OSPF] 10.0.0.3 -> 10.0.0.9 | Rota: s3 -> s9
+[OSPF] 10.0.0.3 -> 10.0.0.9 | Rota: s3 -> s9
+[OSPF] 10.0.0.3 -> 10.0.0.8 | Rota: s3 -> s2 -> s8
+[OSPF] 10.0.0.3 -> 10.0.0.8 | Rota: s3 -> s2 -> s8
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.3 | Rota: s7 -> s1 -> s3
+[OSPF] 10.0.0.7 -> 10.0.0.3 | Rota: s7 -> s1 -> s3
+[OSPF] 10.0.0.7 -> 10.0.0.3 | Rota: s7 -> s1 -> s3
+[OSPF] 10.0.0.7 -> 10.0.0.3 | Rota: s7 -> s1 -> s3
+[OSPF] 10.0.0.1 -> 10.0.0.6 | Rota: s1 -> s3 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.6 | Rota: s1 -> s3 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.6 | Rota: s1 -> s3 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.3 | Rota: s1 -> s3
+[OSPF] 10.0.0.1 -> 10.0.0.9 | Rota: s1 -> s3 -> s9
+[OSPF] 10.0.0.1 -> 10.0.0.9 | Rota: s1 -> s3 -> s9
+[OSPF] 10.0.0.1 -> 10.0.0.7 | Rota: s1 -> s7
+[OSPF] 10.0.0.1 -> 10.0.0.8 | Rota: s1 -> s2 -> s8
+[OSPF] 10.0.0.1 -> 10.0.0.8 | Rota: s1 -> s2 -> s8
+[OSPF] 10.0.0.1 -> 10.0.0.2 | Rota: s1 -> s2
+[OSPF] 10.0.0.1 -> 10.0.0.5 | Rota: s1 -> s2 -> s5
+[OSPF] 10.0.0.1 -> 10.0.0.5 | Rota: s1 -> s2 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.9 -> 10.0.0.1 | Rota: s9 -> s3 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.1 | Rota: s9 -> s3 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.2 | Rota: s9 -> s3 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.9 -> 10.0.0.5 | Rota: s9 -> s6 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.5 | Rota: s9 -> s6 -> s5
+[OSPF] 10.0.0.5 -> 10.0.0.1 | Rota: s5 -> s2 -> s1
+[OSPF] 10.0.0.5 -> 10.0.0.9 | Rota: s5 -> s6 -> s9
+[OSPF] 10.0.0.5 -> 10.0.0.9 | Rota: s5 -> s6 -> s9
+[OSPF] 10.0.0.5 -> 10.0.0.9 | Rota: s5 -> s6 -> s9
+[OSPF] 10.0.0.5 -> 10.0.0.7 | Rota: s5 -> s8 -> s7
+[OSPF] 10.0.0.5 -> 10.0.0.3 | Rota: s5 -> s2 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.3 | Rota: s5 -> s2 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.2 | Rota: s5 -> s2
+[OSPF] 10.0.0.5 -> 10.0.0.2 | Rota: s5 -> s2
+[OSPF] 10.0.0.5 -> 10.0.0.9 | Rota: s5 -> s6 -> s9
+[OSPF] 10.0.0.5 -> 10.0.0.8 | Rota: s5 -> s8
+[OSPF] 10.0.0.5 -> 10.0.0.4 | Rota: s5 -> s6 -> s4
+[OSPF] 10.0.0.5 -> 10.0.0.4 | Rota: s5 -> s6 -> s4
+[OSPF] 10.0.0.6 -> 10.0.0.9 | Rota: s6 -> s9
+[OSPF] 10.0.0.6 -> 10.0.0.5 | Rota: s6 -> s5
+[OSPF] 10.0.0.6 -> 10.0.0.5 | Rota: s6 -> s5
+[OSPF] 10.0.0.6 -> 10.0.0.9 | Rota: s6 -> s9
+[OSPF] 10.0.0.6 -> 10.0.0.1 | Rota: s6 -> s3 -> s1
+[OSPF] 10.0.0.6 -> 10.0.0.8 | Rota: s6 -> s5 -> s8
+[OSPF] 10.0.0.6 -> 10.0.0.1 | Rota: s6 -> s3 -> s1
+[OSPF] 10.0.0.6 -> 10.0.0.1 | Rota: s6 -> s3 -> s1
+[OSPF] 10.0.0.6 -> 10.0.0.2 | Rota: s6 -> s3 -> s2
+[OSPF] 10.0.0.6 -> 10.0.0.2 | Rota: s6 -> s3 -> s2
+[OSPF] 10.0.0.6 -> 10.0.0.4 | Rota: s6 -> s4
+[OSPF] 10.0.0.6 -> 10.0.0.4 | Rota: s6 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s6
+[OSPF] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s6
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.7 | Rota: s4 -> s7
+[OSPF] 10.0.0.4 -> 10.0.0.7 | Rota: s4 -> s7
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.9 | Rota: s4 -> s6 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.9 | Rota: s4 -> s6 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.5 -> 10.0.0.7 | Rota: s5 -> s8 -> s7
+[OSPF] 10.0.0.5 -> 10.0.0.2 | Rota: s5 -> s2
+[OSPF] 10.0.0.5 -> 10.0.0.4 | Rota: s5 -> s6 -> s4
+[OSPF] 10.0.0.5 -> 10.0.0.4 | Rota: s5 -> s6 -> s4
+[OSPF] 10.0.0.5 -> 10.0.0.1 | Rota: s5 -> s2 -> s1
+[OSPF] 10.0.0.5 -> 10.0.0.9 | Rota: s5 -> s6 -> s9
+[OSPF] 10.0.0.5 -> 10.0.0.9 | Rota: s5 -> s6 -> s9
+[OSPF] 10.0.0.5 -> 10.0.0.9 | Rota: s5 -> s6 -> s9
+[OSPF] 10.0.0.5 -> 10.0.0.9 | Rota: s5 -> s6 -> s9
+[OSPF] 10.0.0.5 -> 10.0.0.1 | Rota: s5 -> s2 -> s1
+[OSPF] 10.0.0.5 -> 10.0.0.1 | Rota: s5 -> s2 -> s1
+[OSPF] 10.0.0.5 -> 10.0.0.8 | Rota: s5 -> s8
+[OSPF] 10.0.0.5 -> 10.0.0.8 | Rota: s5 -> s8
+[OSPF] 10.0.0.5 -> 10.0.0.8 | Rota: s5 -> s8
+[OSPF] 10.0.0.5 -> 10.0.0.3 | Rota: s5 -> s2 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.3 | Rota: s5 -> s2 -> s3
+[OSPF] 10.0.0.1 -> 10.0.0.6 | Rota: s1 -> s3 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.6 | Rota: s1 -> s3 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.6 | Rota: s1 -> s3 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.6 | Rota: s1 -> s3 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.5 | Rota: s1 -> s2 -> s5
+[OSPF] 10.0.0.1 -> 10.0.0.9 | Rota: s1 -> s3 -> s9
+[OSPF] 10.0.0.1 -> 10.0.0.9 | Rota: s1 -> s3 -> s9
+[OSPF] 10.0.0.1 -> 10.0.0.8 | Rota: s1 -> s2 -> s8
+[OSPF] 10.0.0.1 -> 10.0.0.8 | Rota: s1 -> s2 -> s8
+[OSPF] 10.0.0.1 -> 10.0.0.3 | Rota: s1 -> s3
+[OSPF] 10.0.0.1 -> 10.0.0.5 | Rota: s1 -> s2 -> s5
+[OSPF] 10.0.0.1 -> 10.0.0.5 | Rota: s1 -> s2 -> s5
+[OSPF] 10.0.0.1 -> 10.0.0.5 | Rota: s1 -> s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.9 | Rota: s3 -> s9
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.1 | Rota: s9 -> s3 -> s1
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.5 | Rota: s1 -> s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.9 | Rota: s3 -> s9
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.1 | Rota: s9 -> s3 -> s1
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.8 | Rota: s1 -> s2 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.6 | Rota: s1 -> s3 -> s6
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.9 | Rota: s8 -> s9
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.2 | Rota: s9 -> s3 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.6 | Rota: s1 -> s3 -> s6
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.4 | Rota: s8 -> s7 -> s4
+[OSPF] 10.0.0.3 -> 10.0.0.2 | Rota: s3 -> s2
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.2 | Rota: s9 -> s3 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.5 -> 10.0.0.1 | Rota: s5 -> s2 -> s1
+[OSPF] 10.0.0.1 -> 10.0.0.5 | Rota: s1 -> s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.4 | Rota: s8 -> s7 -> s4
+[OSPF] 10.0.0.3 -> 10.0.0.2 | Rota: s3 -> s2
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.5 -> 10.0.0.2 | Rota: s5 -> s2
+[OSPF] 10.0.0.1 -> 10.0.0.6 | Rota: s1 -> s3 -> s6
+[OSPF] 10.0.0.4 -> 10.0.0.7 | Rota: s4 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.2 | Rota: s8 -> s2
+[OSPF] 10.0.0.3 -> 10.0.0.2 | Rota: s3 -> s2
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.5 | Rota: s9 -> s6 -> s5
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.5 -> 10.0.0.2 | Rota: s5 -> s2
+[OSPF] 10.0.0.1 -> 10.0.0.6 | Rota: s1 -> s3 -> s6
+[OSPF] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.2 | Rota: s8 -> s2
+[OSPF] 10.0.0.3 -> 10.0.0.2 | Rota: s3 -> s2
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.5 -> 10.0.0.2 | Rota: s5 -> s2
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.5 -> 10.0.0.4 | Rota: s5 -> s6 -> s4
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.2 | Rota: s9 -> s3 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.5 -> 10.0.0.4 | Rota: s5 -> s6 -> s4
+[OSPF] 10.0.0.1 -> 10.0.0.8 | Rota: s1 -> s2 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.8 | Rota: s3 -> s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.2 | Rota: s9 -> s3 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.5 -> 10.0.0.1 | Rota: s5 -> s2 -> s1
+[OSPF] 10.0.0.1 -> 10.0.0.9 | Rota: s1 -> s3 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.8 | Rota: s3 -> s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.3 | Rota: s7 -> s1 -> s3
+[OSPF] 10.0.0.9 -> 10.0.0.1 | Rota: s9 -> s3 -> s1
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.5 -> 10.0.0.1 | Rota: s5 -> s2 -> s1
+[OSPF] 10.0.0.1 -> 10.0.0.9 | Rota: s1 -> s3 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.4 | Rota: s8 -> s7 -> s4
+[OSPF] 10.0.0.3 -> 10.0.0.9 | Rota: s3 -> s9
+[OSPF] 10.0.0.7 -> 10.0.0.3 | Rota: s7 -> s1 -> s3
+[OSPF] 10.0.0.9 -> 10.0.0.1 | Rota: s9 -> s3 -> s1
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.5 -> 10.0.0.9 | Rota: s5 -> s6 -> s9
+[OSPF] 10.0.0.1 -> 10.0.0.9 | Rota: s1 -> s3 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.4 | Rota: s8 -> s7 -> s4
+[OSPF] 10.0.0.3 -> 10.0.0.9 | Rota: s3 -> s9
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.1 | Rota: s9 -> s3 -> s1
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.6 -> 10.0.0.7 | Rota: s6 -> s4 -> s7
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.9 | Rota: s1 -> s3 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.2 | Rota: s8 -> s2
+[OSPF] 10.0.0.3 -> 10.0.0.9 | Rota: s3 -> s9
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.6 -> 10.0.0.1 | Rota: s6 -> s3 -> s1
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.3 | Rota: s1 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.2 | Rota: s8 -> s2
+[OSPF] 10.0.0.3 -> 10.0.0.9 | Rota: s3 -> s9
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.2 -> 10.0.0.4 | Rota: s2 -> s1 -> s4
+[OSPF] 10.0.0.6 -> 10.0.0.5 | Rota: s6 -> s5
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.8 | Rota: s1 -> s2 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.2 | Rota: s8 -> s2
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.5 | Rota: s6 -> s5
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.8 | Rota: s1 -> s2 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.7 | Rota: s4 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.4 | Rota: s2 -> s1 -> s4
+[OSPF] 10.0.0.6 -> 10.0.0.5 | Rota: s6 -> s5
+[OSPF] 10.0.0.5 -> 10.0.0.2 | Rota: s5 -> s2
+[OSPF] 10.0.0.1 -> 10.0.0.8 | Rota: s1 -> s2 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.8 | Rota: s3 -> s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.1 | Rota: s9 -> s3 -> s1
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.6 -> 10.0.0.4 | Rota: s6 -> s4
+[OSPF] 10.0.0.5 -> 10.0.0.2 | Rota: s5 -> s2
+[OSPF] 10.0.0.1 -> 10.0.0.8 | Rota: s1 -> s2 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.8 | Rota: s3 -> s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.1 | Rota: s9 -> s3 -> s1
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.6 -> 10.0.0.4 | Rota: s6 -> s4
+[OSPF] 10.0.0.5 -> 10.0.0.8 | Rota: s5 -> s8
+[OSPF] 10.0.0.1 -> 10.0.0.6 | Rota: s1 -> s3 -> s6
+[OSPF] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.9 | Rota: s8 -> s9
+[OSPF] 10.0.0.3 -> 10.0.0.2 | Rota: s3 -> s2
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.6 -> 10.0.0.8 | Rota: s6 -> s5 -> s8
+[OSPF] 10.0.0.5 -> 10.0.0.8 | Rota: s5 -> s8
+[OSPF] 10.0.0.1 -> 10.0.0.7 | Rota: s1 -> s7
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.9 | Rota: s8 -> s9
+[OSPF] 10.0.0.3 -> 10.0.0.2 | Rota: s3 -> s2
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.5 | Rota: s9 -> s6 -> s5
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.6 -> 10.0.0.2 | Rota: s6 -> s3 -> s2
+[OSPF] 10.0.0.5 -> 10.0.0.4 | Rota: s5 -> s6 -> s4
+[OSPF] 10.0.0.1 -> 10.0.0.5 | Rota: s1 -> s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.9 | Rota: s8 -> s9
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.5 | Rota: s9 -> s6 -> s5
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.6 -> 10.0.0.1 | Rota: s6 -> s3 -> s1
+[OSPF] 10.0.0.5 -> 10.0.0.4 | Rota: s5 -> s6 -> s4
+[OSPF] 10.0.0.1 -> 10.0.0.5 | Rota: s1 -> s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.9 | Rota: s4 -> s6 -> s9
+[OSPF] 10.0.0.8 -> 10.0.0.9 | Rota: s8 -> s9
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.5 | Rota: s9 -> s6 -> s5
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.6 -> 10.0.0.5 | Rota: s6 -> s5
+[OSPF] 10.0.0.5 -> 10.0.0.9 | Rota: s5 -> s6 -> s9
+[OSPF] 10.0.0.1 -> 10.0.0.5 | Rota: s1 -> s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.9 | Rota: s4 -> s6 -> s9
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.2 | Rota: s3 -> s2
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.5 | Rota: s9 -> s6 -> s5
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.1 | Rota: s6 -> s3 -> s1
+[OSPF] 10.0.0.5 -> 10.0.0.9 | Rota: s5 -> s6 -> s9
+[OSPF] 10.0.0.1 -> 10.0.0.5 | Rota: s1 -> s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.2 | Rota: s3 -> s2
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.2 | Rota: s9 -> s3 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.1 | Rota: s6 -> s3 -> s1
+[OSPF] 10.0.0.5 -> 10.0.0.1 | Rota: s5 -> s2 -> s1
+[OSPF] 10.0.0.1 -> 10.0.0.6 | Rota: s1 -> s3 -> s6
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.2 | Rota: s9 -> s3 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.8 | Rota: s6 -> s5 -> s8
+[OSPF] 10.0.0.5 -> 10.0.0.1 | Rota: s5 -> s2 -> s1
+[OSPF] 10.0.0.1 -> 10.0.0.6 | Rota: s1 -> s3 -> s6
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.1 | Rota: s9 -> s3 -> s1
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.8 | Rota: s6 -> s5 -> s8
+[OSPF] 10.0.0.5 -> 10.0.0.8 | Rota: s5 -> s8
+[OSPF] 10.0.0.1 -> 10.0.0.6 | Rota: s1 -> s3 -> s6
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.2 | Rota: s6 -> s3 -> s2
+[OSPF] 10.0.0.5 -> 10.0.0.8 | Rota: s5 -> s8
+[OSPF] 10.0.0.1 -> 10.0.0.6 | Rota: s1 -> s3 -> s6
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.2 | Rota: s6 -> s3 -> s2
+[OSPF] 10.0.0.5 -> 10.0.0.3 | Rota: s5 -> s2 -> s3
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.4 | Rota: s8 -> s7 -> s4
+[OSPF] 10.0.0.3 -> 10.0.0.9 | Rota: s3 -> s9
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.2 | Rota: s6 -> s3 -> s2
+[OSPF] 10.0.0.5 -> 10.0.0.3 | Rota: s5 -> s2 -> s3
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.4 | Rota: s8 -> s7 -> s4
+[OSPF] 10.0.0.3 -> 10.0.0.9 | Rota: s3 -> s9
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.2 | Rota: s6 -> s3 -> s2
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.9 | Rota: s3 -> s9
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.9 | Rota: s6 -> s9
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.2 | Rota: s8 -> s2
+[OSPF] 10.0.0.3 -> 10.0.0.9 | Rota: s3 -> s9
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.2 | Rota: s6 -> s3 -> s2
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.9 | Rota: s1 -> s3 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.2 | Rota: s8 -> s2
+[OSPF] 10.0.0.3 -> 10.0.0.9 | Rota: s3 -> s9
+[OSPF] 10.0.0.7 -> 10.0.0.3 | Rota: s7 -> s1 -> s3
+[OSPF] 10.0.0.9 -> 10.0.0.2 | Rota: s9 -> s3 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.8 | Rota: s6 -> s5 -> s8
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.9 | Rota: s1 -> s3 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.3 | Rota: s7 -> s1 -> s3
+[OSPF] 10.0.0.9 -> 10.0.0.2 | Rota: s9 -> s3 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.8 | Rota: s6 -> s5 -> s8
+[OSPF] 10.0.0.5 -> 10.0.0.2 | Rota: s5 -> s2
+[OSPF] 10.0.0.1 -> 10.0.0.9 | Rota: s1 -> s3 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.3 | Rota: s7 -> s1 -> s3
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.8 | Rota: s6 -> s5 -> s8
+[OSPF] 10.0.0.5 -> 10.0.0.2 | Rota: s5 -> s2
+[OSPF] 10.0.0.1 -> 10.0.0.9 | Rota: s1 -> s3 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.6 | Rota: s3 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.3 | Rota: s7 -> s1 -> s3
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.1 | Rota: s6 -> s3 -> s1
+[OSPF] 10.0.0.5 -> 10.0.0.4 | Rota: s5 -> s6 -> s4
+[OSPF] 10.0.0.1 -> 10.0.0.8 | Rota: s1 -> s2 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.8 | Rota: s3 -> s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.1 | Rota: s6 -> s3 -> s1
+[OSPF] 10.0.0.5 -> 10.0.0.4 | Rota: s5 -> s6 -> s4
+[OSPF] 10.0.0.1 -> 10.0.0.8 | Rota: s1 -> s2 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.7 | Rota: s4 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.8 | Rota: s3 -> s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.9 | Rota: s6 -> s9
+[OSPF] 10.0.0.5 -> 10.0.0.3 | Rota: s5 -> s2 -> s3
+[OSPF] 10.0.0.1 -> 10.0.0.8 | Rota: s1 -> s2 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.7 | Rota: s4 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.8 | Rota: s3 -> s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.8 -> 10.0.0.9 | Rota: s8 -> s9
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.5 | Rota: s6 -> s5
+[OSPF] 10.0.0.5 -> 10.0.0.3 | Rota: s5 -> s2 -> s3
+[OSPF] 10.0.0.1 -> 10.0.0.8 | Rota: s1 -> s2 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.7 | Rota: s4 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.4 | Rota: s8 -> s7 -> s4
+[OSPF] 10.0.0.3 -> 10.0.0.8 | Rota: s3 -> s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.8 -> 10.0.0.9 | Rota: s8 -> s9
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.5 | Rota: s6 -> s5
+[OSPF] 10.0.0.5 -> 10.0.0.1 | Rota: s5 -> s2 -> s1
+[OSPF] 10.0.0.1 -> 10.0.0.5 | Rota: s1 -> s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.7 | Rota: s4 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.4 | Rota: s8 -> s7 -> s4
+[OSPF] 10.0.0.3 -> 10.0.0.6 | Rota: s3 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.1 | Rota: s9 -> s3 -> s1
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.5 | Rota: s6 -> s5
+[OSPF] 10.0.0.5 -> 10.0.0.1 | Rota: s5 -> s2 -> s1
+[OSPF] 10.0.0.1 -> 10.0.0.5 | Rota: s1 -> s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.7 | Rota: s4 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.2 | Rota: s8 -> s2
+[OSPF] 10.0.0.3 -> 10.0.0.2 | Rota: s3 -> s2
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.1 | Rota: s9 -> s3 -> s1
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.5 | Rota: s6 -> s5
+[OSPF] 10.0.0.5 -> 10.0.0.7 | Rota: s5 -> s8 -> s7
+[OSPF] 10.0.0.1 -> 10.0.0.5 | Rota: s1 -> s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.7 | Rota: s4 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.2 | Rota: s8 -> s2
+[OSPF] 10.0.0.3 -> 10.0.0.2 | Rota: s3 -> s2
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.4 | Rota: s6 -> s4
+[OSPF] 10.0.0.5 -> 10.0.0.7 | Rota: s5 -> s8 -> s7
+[OSPF] 10.0.0.1 -> 10.0.0.5 | Rota: s1 -> s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.7 | Rota: s4 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.4 | Rota: s6 -> s4
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.6 | Rota: s1 -> s3 -> s6
+[OSPF] 10.0.0.4 -> 10.0.0.7 | Rota: s4 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.1 | Rota: s9 -> s3 -> s1
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.4 | Rota: s6 -> s4
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.6 | Rota: s1 -> s3 -> s6
+[OSPF] 10.0.0.4 -> 10.0.0.7 | Rota: s4 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.1 | Rota: s9 -> s3 -> s1
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.4 | Rota: s6 -> s4
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.7 | Rota: s1 -> s7
+[OSPF] 10.0.0.4 -> 10.0.0.7 | Rota: s4 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.3 | Rota: s7 -> s1 -> s3
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.7 | Rota: s1 -> s7
+[OSPF] 10.0.0.4 -> 10.0.0.7 | Rota: s4 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.7 | Rota: s5 -> s8 -> s7
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.7 | Rota: s4 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.3 -> 10.0.0.9 | Rota: s3 -> s9
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.7 | Rota: s5 -> s8 -> s7
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.7 | Rota: s4 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.3 -> 10.0.0.9 | Rota: s3 -> s9
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.2 | Rota: s5 -> s2
+[OSPF] 10.0.0.7 -> 10.0.0.3 | Rota: s7 -> s1 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.7 | Rota: s4 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.5 | Rota: s9 -> s6 -> s5
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.1 | Rota: s6 -> s3 -> s1
+[OSPF] 10.0.0.5 -> 10.0.0.2 | Rota: s5 -> s2
+[OSPF] 10.0.0.7 -> 10.0.0.3 | Rota: s7 -> s1 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.5 | Rota: s9 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.2 | Rota: s8 -> s2
+[OSPF] 10.0.0.6 -> 10.0.0.1 | Rota: s6 -> s3 -> s1
+[OSPF] 10.0.0.5 -> 10.0.0.8 | Rota: s5 -> s8
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.7 | Rota: s4 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.2 | Rota: s9 -> s3 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.2 | Rota: s8 -> s2
+[OSPF] 10.0.0.6 -> 10.0.0.8 | Rota: s6 -> s5 -> s8
+[OSPF] 10.0.0.5 -> 10.0.0.8 | Rota: s5 -> s8
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.2 | Rota: s9 -> s3 -> s2
+[OSPF] 10.0.0.6 -> 10.0.0.8 | Rota: s6 -> s5 -> s8
+[OSPF] 10.0.0.5 -> 10.0.0.4 | Rota: s5 -> s6 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.3 | Rota: s7 -> s1 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.8 | Rota: s7 -> s8
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.3 -> 10.0.0.2 | Rota: s3 -> s2
+[OSPF] 10.0.0.6 -> 10.0.0.2 | Rota: s6 -> s3 -> s2
+[OSPF] 10.0.0.5 -> 10.0.0.4 | Rota: s5 -> s6 -> s4
+[OSPF] 10.0.0.1 -> 10.0.0.9 | Rota: s1 -> s3 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.3 -> 10.0.0.2 | Rota: s3 -> s2
+[OSPF] 10.0.0.6 -> 10.0.0.2 | Rota: s6 -> s3 -> s2
+[OSPF] 10.0.0.5 -> 10.0.0.9 | Rota: s5 -> s6 -> s9
+[OSPF] 10.0.0.1 -> 10.0.0.9 | Rota: s1 -> s3 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.6 | Rota: s1 -> s3 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.3 -> 10.0.0.2 | Rota: s3 -> s2
+[OSPF] 10.0.0.6 -> 10.0.0.1 | Rota: s6 -> s3 -> s1
+[OSPF] 10.0.0.5 -> 10.0.0.9 | Rota: s5 -> s6 -> s9
+[OSPF] 10.0.0.1 -> 10.0.0.9 | Rota: s1 -> s3 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.9 | Rota: s4 -> s6 -> s9
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.6 | Rota: s1 -> s3 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.6 -> 10.0.0.1 | Rota: s6 -> s3 -> s1
+[OSPF] 10.0.0.5 -> 10.0.0.9 | Rota: s5 -> s6 -> s9
+[OSPF] 10.0.0.1 -> 10.0.0.9 | Rota: s1 -> s3 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.6 | Rota: s1 -> s3 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.6 -> 10.0.0.5 | Rota: s6 -> s5
+[OSPF] 10.0.0.5 -> 10.0.0.9 | Rota: s5 -> s6 -> s9
+[OSPF] 10.0.0.1 -> 10.0.0.8 | Rota: s1 -> s2 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.9 | Rota: s4 -> s6 -> s9
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.1 -> 10.0.0.3 | Rota: s1 -> s3
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.6 -> 10.0.0.5 | Rota: s6 -> s5
+[OSPF] 10.0.0.5 -> 10.0.0.1 | Rota: s5 -> s2 -> s1
+[OSPF] 10.0.0.1 -> 10.0.0.8 | Rota: s1 -> s2 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.1 -> 10.0.0.9 | Rota: s1 -> s3 -> s9
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.6 -> 10.0.0.5 | Rota: s6 -> s5
+[OSPF] 10.0.0.5 -> 10.0.0.1 | Rota: s5 -> s2 -> s1
+[OSPF] 10.0.0.1 -> 10.0.0.8 | Rota: s1 -> s2 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.6 -> 10.0.0.5 | Rota: s6 -> s5
+[OSPF] 10.0.0.5 -> 10.0.0.8 | Rota: s5 -> s8
+[OSPF] 10.0.0.1 -> 10.0.0.8 | Rota: s1 -> s2 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.2 | Rota: s9 -> s3 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.6 -> 10.0.0.4 | Rota: s6 -> s4
+[OSPF] 10.0.0.5 -> 10.0.0.8 | Rota: s5 -> s8
+[OSPF] 10.0.0.1 -> 10.0.0.5 | Rota: s1 -> s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.2 | Rota: s9 -> s3 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.6 -> 10.0.0.4 | Rota: s6 -> s4
+[OSPF] 10.0.0.5 -> 10.0.0.3 | Rota: s5 -> s2 -> s3
+[OSPF] 10.0.0.1 -> 10.0.0.5 | Rota: s1 -> s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.6 -> 10.0.0.4 | Rota: s6 -> s4
+[OSPF] 10.0.0.5 -> 10.0.0.3 | Rota: s5 -> s2 -> s3
+[OSPF] 10.0.0.1 -> 10.0.0.5 | Rota: s1 -> s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.6 -> 10.0.0.4 | Rota: s6 -> s4
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.5 | Rota: s1 -> s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.9 -> 10.0.0.1 | Rota: s9 -> s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.9 -> 10.0.0.1 | Rota: s9 -> s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.4 | Rota: s5 -> s6 -> s4
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.1 | Rota: s9 -> s3 -> s1
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.6 -> 10.0.0.1 | Rota: s6 -> s3 -> s1
+[OSPF] 10.0.0.5 -> 10.0.0.4 | Rota: s5 -> s6 -> s4
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.1 | Rota: s9 -> s3 -> s1
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.1 | Rota: s6 -> s3 -> s1
+[OSPF] 10.0.0.5 -> 10.0.0.3 | Rota: s5 -> s2 -> s3
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.6 -> 10.0.0.1 | Rota: s6 -> s3 -> s1
+[OSPF] 10.0.0.5 -> 10.0.0.3 | Rota: s5 -> s2 -> s3
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.6 -> 10.0.0.1 | Rota: s6 -> s3 -> s1
+[OSPF] 10.0.0.5 -> 10.0.0.1 | Rota: s5 -> s2 -> s1
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.6 -> 10.0.0.8 | Rota: s6 -> s5 -> s8
+[OSPF] 10.0.0.5 -> 10.0.0.1 | Rota: s5 -> s2 -> s1
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.1 | Rota: s9 -> s3 -> s1
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.6 -> 10.0.0.8 | Rota: s6 -> s5 -> s8
+[OSPF] 10.0.0.5 -> 10.0.0.7 | Rota: s5 -> s8 -> s7
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.1 | Rota: s9 -> s3 -> s1
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.5 -> 10.0.0.9 | Rota: s5 -> s6 -> s9
+[OSPF] 10.0.0.5 -> 10.0.0.7 | Rota: s5 -> s8 -> s7
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.5 -> 10.0.0.9 | Rota: s5 -> s6 -> s9
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.1 -> 10.0.0.7 | Rota: s1 -> s7
+[OSPF] 10.0.0.9 -> 10.0.0.8 | Rota: s9 -> s8
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.6 -> 10.0.0.8 | Rota: s6 -> s5 -> s8
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.6 -> 10.0.0.8 | Rota: s6 -> s5 -> s8
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.6 -> 10.0.0.2 | Rota: s6 -> s3 -> s2
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.5 | Rota: s9 -> s6 -> s5
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.6 -> 10.0.0.2 | Rota: s6 -> s3 -> s2
+[OSPF] 10.0.0.5 -> 10.0.0.7 | Rota: s5 -> s8 -> s7
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.5 | Rota: s9 -> s6 -> s5
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.6 -> 10.0.0.2 | Rota: s6 -> s3 -> s2
+[OSPF] 10.0.0.5 -> 10.0.0.7 | Rota: s5 -> s8 -> s7
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.5 | Rota: s9 -> s6 -> s5
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.6 -> 10.0.0.2 | Rota: s6 -> s3 -> s2
+[OSPF] 10.0.0.5 -> 10.0.0.2 | Rota: s5 -> s2
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.5 | Rota: s9 -> s6 -> s5
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.5 -> 10.0.0.4 | Rota: s5 -> s6 -> s4
+[OSPF] 10.0.0.5 -> 10.0.0.2 | Rota: s5 -> s2
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.4 | Rota: s5 -> s6 -> s4
+[OSPF] 10.0.0.5 -> 10.0.0.4 | Rota: s5 -> s6 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.1 | Rota: s6 -> s3 -> s1
+[OSPF] 10.0.0.5 -> 10.0.0.4 | Rota: s5 -> s6 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.1 | Rota: s6 -> s3 -> s1
+[OSPF] 10.0.0.6 -> 10.0.0.5 | Rota: s6 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.7 | Rota: s5 -> s8 -> s7
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.4 | Rota: s6 -> s4
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.4 | Rota: s6 -> s4
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.2 | Rota: s9 -> s3 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.4 | Rota: s6 -> s4
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.2 | Rota: s9 -> s3 -> s2
+[OSPF] 10.0.0.1 -> 10.0.0.8 | Rota: s1 -> s2 -> s8
+[OSPF] 10.0.0.6 -> 10.0.0.4 | Rota: s6 -> s4
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.2 | Rota: s9 -> s3 -> s2
+[OSPF] 10.0.0.1 -> 10.0.0.8 | Rota: s1 -> s2 -> s8
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.8 | Rota: s6 -> s5 -> s8
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.2 | Rota: s9 -> s3 -> s2
+[OSPF] 10.0.0.1 -> 10.0.0.2 | Rota: s1 -> s2
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.6 -> 10.0.0.1 | Rota: s6 -> s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s6
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.6 -> 10.0.0.1 | Rota: s6 -> s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.8 | Rota: s7 -> s8
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.5 -> 10.0.0.8 | Rota: s5 -> s8
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.6 -> 10.0.0.2 | Rota: s6 -> s3 -> s2
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.6 | Rota: s5 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.6 -> 10.0.0.2 | Rota: s6 -> s3 -> s2
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.6 -> 10.0.0.9 | Rota: s6 -> s9
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.1 -> 10.0.0.4 | Rota: s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.5 -> 10.0.0.1 | Rota: s5 -> s2 -> s1
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.4 | Rota: s2 -> s1 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.5 -> 10.0.0.3 | Rota: s5 -> s2 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.5 -> 10.0.0.3 | Rota: s5 -> s2 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.4 -> 10.0.0.1 | Rota: s4 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.5 -> 10.0.0.2 | Rota: s5 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.6 | Rota: s3 -> s6
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.6 -> 10.0.0.3 | Rota: s6 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.8 | Rota: s4 -> s7 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.4 -> 10.0.0.3 | Rota: s4 -> s1 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.4 -> 10.0.0.7 | Rota: s4 -> s7
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.4 -> 10.0.0.7 | Rota: s4 -> s7
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.4 -> 10.0.0.6 | Rota: s4 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.4 -> 10.0.0.2 | Rota: s4 -> s1 -> s2
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.4 | Rota: s3 -> s1 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.3 -> 10.0.0.1 | Rota: s3 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.3 | Rota: s9 -> s3
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.5 | Rota: s8 -> s5
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.6 | Rota: s8 -> s5 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.4 | Rota: s9 -> s6 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.9 -> 10.0.0.6 | Rota: s9 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.1 | Rota: s8 -> s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.8 | Rota: s7 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.5 | Rota: s7 -> s8 -> s5
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.7 -> 10.0.0.9 | Rota: s7 -> s9
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.1 | Rota: s7 -> s1
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.2 | Rota: s7 -> s1 -> s2
+[OSPF] 10.0.0.2 -> 10.0.0.7 | Rota: s2 -> s1 -> s7
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.1 | Rota: s2 -> s1
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.9 -> 10.0.0.7 | Rota: s9 -> s7
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.8 | Rota: s2 -> s8
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.6 | Rota: s2 -> s3 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.8 -> 10.0.0.3 | Rota: s8 -> s2 -> s3
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.3 | Rota: s2 -> s3
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.9 | Rota: s2 -> s3 -> s9
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.2 -> 10.0.0.5 | Rota: s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.4 | Rota: s7 -> s4
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.7 -> 10.0.0.6 | Rota: s7 -> s4 -> s6
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[OSPF] 10.0.0.8 -> 10.0.0.7 | Rota: s8 -> s7
+[FALHA] Enlace s1 <-> s2 caiu (porta 2). Limpando fluxos!
+[FALHA] Enlace s1 <-> s4 caiu (porta 4). Limpando fluxos!
+[FALHA] Enlace s3 <-> s2 caiu (porta 2). Limpando fluxos!
+[FALHA] Enlace s2 <-> s5 caiu (porta 4). Limpando fluxos!
+[FALHA] Enlace s1 <-> s3 caiu (porta 3). Limpando fluxos!
+[FALHA] Enlace s6 <-> s3 caiu (porta 4). Limpando fluxos!
+[FALHA] Enlace s6 <-> s5 caiu (porta 2). Limpando fluxos!
+[FALHA] Enlace s7 <-> s4 caiu (porta 4). Limpando fluxos!
+[FALHA] Enlace s8 <-> s5 caiu (porta 4). Limpando fluxos!
+[FALHA] Enlace s6 <-> s4 caiu (porta 3). Limpando fluxos!
+[FALHA] Enlace s6 <-> s9 caiu (porta 5). Limpando fluxos!
+[FALHA] Enlace s1 <-> s7 caiu (porta 5). Limpando fluxos!
+[FALHA] Enlace s8 <-> s7 caiu (porta 2). Limpando fluxos!
+[FALHA] Enlace s8 <-> s9 caiu (porta 3). Limpando fluxos!
+[FALHA] Enlace s8 <-> s2 caiu (porta 5). Limpando fluxos!
+[FALHA] Enlace s3 <-> s9 caiu (porta 5). Limpando fluxos!
+[FALHA] Enlace s9 <-> s7 caiu (porta 3). Limpando fluxos!

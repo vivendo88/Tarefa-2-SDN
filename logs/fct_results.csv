@@ -1,0 +1,9 @@
+topology,routing,exp,fct_seconds,fail_epoch
+torus,ospf,1,37.3107,
+torus,ospf,2,38.0101,1796012239.997
+torus,ecmp,1,36.9557,
+torus,ecmp,2,37.4910,1796012350.839
+spineleaf,ospf,1,23.9095,
+spineleaf,ospf,2,24.1187,1796012444.657
+spineleaf,ecmp,1,23.4555,
+spineleaf,ecmp,2,25.2120,1796012523.806

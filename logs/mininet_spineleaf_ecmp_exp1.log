@@ -1,0 +1,33 @@
+*** Creating network
+*** Adding hosts:
+h3 h4 h5 h6 h7 h8 
+*** Adding switches:
+s1 s2 s3 s4 s5 s6 s7 s8 
+*** Adding links:
+(10.00Mbit) (10.00Mbit) (h3, s3) (10.00Mbit) (10.00Mbit) (h4, s4) (10.00Mbit) (10.00Mbit) (h5, s5) (10.00Mbit) (10.00Mbit) (h6, s6) (10.00Mbit) (10.00Mbit) (h7, s7) (10.00Mbit) (10.00Mbit) (h8, s8) (10.00Mbit) (10.00Mbit) (s3, s1) (10.00Mbit) (10.00Mbit) (s3, s2) (10.00Mbit) (10.00Mbit) (s4, s1) (10.00Mbit) (10.00Mbit) (s4, s2) (10.00Mbit) (10.00Mbit) (s5, s1) (10.00Mbit) (10.00Mbit) (s5, s2) (10.00Mbit) (10.00Mbit) (s6, s1) (10.00Mbit) (10.00Mbit) (s6, s2) (10.00Mbit) (10.00Mbit) (s7, s1) (10.00Mbit) (10.00Mbit) (s7, s2) (10.00Mbit) (10.00Mbit) (s8, s1) (10.00Mbit) (10.00Mbit) (s8, s2) 
+*** Configuring hosts
+h3 h4 h5 h6 h7 h8 
+*** Starting controller
+c0 
+*** Starting 8 switches
+s1 (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) s2 (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) s3 (10.00Mbit) (10.00Mbit) (10.00Mbit) s4 (10.00Mbit) (10.00Mbit) (10.00Mbit) s5 (10.00Mbit) (10.00Mbit) (10.00Mbit) s6 (10.00Mbit) (10.00Mbit) (10.00Mbit) s7 (10.00Mbit) (10.00Mbit) (10.00Mbit) s8 (10.00Mbit) (10.00Mbit) (10.00Mbit) ...(10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) 
+*** Executando net.pingAll()...
+*** Ping: testing ping reachability
+h3 -> h4 h5 h6 h7 h8 
+h4 -> h3 h5 h6 h7 h8 
+h5 -> h3 h4 h6 h7 h8 
+h6 -> h3 h4 h5 h7 h8 
+h7 -> h3 h4 h5 h6 h8 
+h8 -> h3 h4 h5 h6 h7 
+*** Results: 0% dropped (30/30 received)
+*** 30 fluxos Iperf iniciados (bloco=5M, link=10Mbps).
+*** [FCT] Total: 23.46s (salvo em logs/fct_results.csv)
+*** Stopping 1 controllers
+c0 
+*** Stopping 18 links
+..................
+*** Stopping 8 switches
+s1 s2 s3 s4 s5 s6 s7 s8 
+*** Stopping 6 hosts
+h3 h4 h5 h6 h7 h8 
+*** Done

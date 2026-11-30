@@ -1,0 +1,36 @@
+*** Creating network
+*** Adding hosts:
+h1 h2 h3 h4 h5 h6 h7 h8 h9 
+*** Adding switches:
+s1 s2 s3 s4 s5 s6 s7 s8 s9 
+*** Adding links:
+(10.00Mbit) (10.00Mbit) (h1, s1) (10.00Mbit) (10.00Mbit) (h2, s2) (10.00Mbit) (10.00Mbit) (h3, s3) (10.00Mbit) (10.00Mbit) (h4, s4) (10.00Mbit) (10.00Mbit) (h5, s5) (10.00Mbit) (10.00Mbit) (h6, s6) (10.00Mbit) (10.00Mbit) (h7, s7) (10.00Mbit) (10.00Mbit) (h8, s8) (10.00Mbit) (10.00Mbit) (h9, s9) (10.00Mbit) (10.00Mbit) (s1, s2) (10.00Mbit) (10.00Mbit) (s1, s4) (10.00Mbit) (10.00Mbit) (s2, s3) (10.00Mbit) (10.00Mbit) (s2, s5) (10.00Mbit) (10.00Mbit) (s3, s1) (10.00Mbit) (10.00Mbit) (s3, s6) (10.00Mbit) (10.00Mbit) (s4, s5) (10.00Mbit) (10.00Mbit) (s4, s7) (10.00Mbit) (10.00Mbit) (s5, s6) (10.00Mbit) (10.00Mbit) (s5, s8) (10.00Mbit) (10.00Mbit) (s6, s4) (10.00Mbit) (10.00Mbit) (s6, s9) (10.00Mbit) (10.00Mbit) (s7, s1) (10.00Mbit) (10.00Mbit) (s7, s8) (10.00Mbit) (10.00Mbit) (s8, s2) (10.00Mbit) (10.00Mbit) (s8, s9) (10.00Mbit) (10.00Mbit) (s9, s3) (10.00Mbit) (10.00Mbit) (s9, s7) 
+*** Configuring hosts
+h1 h2 h3 h4 h5 h6 h7 h8 h9 
+*** Starting controller
+c0 
+*** Starting 9 switches
+s1 (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) s2 (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) s3 (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) s4 (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) s5 (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) s6 (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) s7 (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) s8 (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) s9 (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) ...(10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) (10.00Mbit) 
+*** Executando net.pingAll()...
+*** Ping: testing ping reachability
+h1 -> h2 h3 h4 h5 h6 h7 h8 h9 
+h2 -> h1 h3 h4 h5 h6 h7 h8 h9 
+h3 -> h1 h2 h4 h5 h6 h7 h8 h9 
+h4 -> h1 h2 h3 h5 h6 h7 h8 h9 
+h5 -> h1 h2 h3 h4 h6 h7 h8 h9 
+h6 -> h1 h2 h3 h4 h5 h7 h8 h9 
+h7 -> h1 h2 h3 h4 h5 h6 h8 h9 
+h8 -> h1 h2 h3 h4 h5 h6 h7 h9 
+h9 -> h1 h2 h3 h4 h5 h6 h7 h8 
+*** Results: 0% dropped (72/72 received)
+*** 72 fluxos Iperf iniciados (bloco=5M, link=10Mbps).
+*** [FCT] Total: 37.31s (salvo em logs/fct_results.csv)
+*** Stopping 1 controllers
+c0 
+*** Stopping 27 links
+...........................
+*** Stopping 9 switches
+s1 s2 s3 s4 s5 s6 s7 s8 s9 
+*** Stopping 9 hosts
+h1 h2 h3 h4 h5 h6 h7 h8 h9 
+*** Done
