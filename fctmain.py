@@ -1,58 +1,43 @@
 #!/usr/bin/env python3
-"""Orquestrador Mininet enxuto (fctmain.py) com fluxo sequencial manual/automático da Parte 2."""
+"""Orquestrador Mininet (fctmain.py) para os Experimentos 1 (FCT) e 2 (Falhas)."""
 
 import argparse
 import csv
 from functools import partial
 import os
-import shutil
 import subprocess
 import time
 
-from mininet.cli import CLI
+from mininet.link import TCLink
 from mininet.log import info, setLogLevel
 from mininet.net import Mininet
 from mininet.node import OVSKernelSwitch, RemoteController
 
-from topologies import get_topology
+from topologies import TOPOS
 
+SIZE = "5M"       # Bloco fixo de dados por fluxo Iperf
+BW = 10           # Largura de banda dos enlaces (Mbps)
+FAIL_DELAY = 12   # Segundos após o início do estresse para derrubar o enlace no Exp 2
 FAILURE_LINKS = {"torus": ("s4", "s5"), "spineleaf": ("s3", "s1")}
 
 
-def step_pause(net, msg, auto=False):
-    """Exibe a etapa atual e aguarda [ENTER] (ou 'cli' para debug) no modo manual."""
-    info(f"\n>>> {msg}\n")
-    if auto:
-        return
-    while True:
-        resp = input("  [ENTER] avançar | digite 'cli' para abrir o Mininet: ").strip().lower()
-        if resp == "cli":
-            CLI(net)
-        else:
-            break
-
-
-def save_fct(topo, routing, exp, size, fct_seconds):
-    """Salva o tempo total de conclusão de fluxos (FCT) em logs/fct_results.csv."""
+def save_result(topo, routing, exp, fct_seconds, fail_epoch=""):
+    """Salva o FCT e o timestamp da falha (Exp 2) em logs/fct_results.csv."""
     os.makedirs("logs", exist_ok=True)
     path = os.path.join("logs", "fct_results.csv")
     exists = os.path.isfile(path)
     with open(path, "a", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         if not exists:
-            w.writerow(["topology", "routing", "exp", "size", "fct_seconds"])
-        w.writerow([topo, routing, exp, size, f"{fct_seconds:.4f}"])
+            w.writerow(["topology", "routing", "exp", "fct_seconds", "fail_epoch"])
+        w.writerow([topo, routing, exp, f"{fct_seconds:.4f}", f"{fail_epoch:.3f}" if fail_epoch else ""])
     info(f"*** [FCT] Total: {fct_seconds:.2f}s (salvo em {path})\n")
 
 
-def run_experiment(args):
-    # Sincroniza o algoritmo com o controlador Ryu
-    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".routing_mode"), "w") as f:
-        f.write(args.routing)
-
-    # 1. Inicialização: instancia a topologia e desabilita IPv6
+def run_experiment(topo, routing, exp):
+    # 1. Inicialização: instancia a topologia com enlaces de 10 Mbps e desabilita IPv6
     sw = partial(OVSKernelSwitch, protocols="OpenFlow13")
-    net = Mininet(topo=get_topology(args.topology), controller=None, switch=sw, autoSetMacs=False)
+    net = Mininet(topo=TOPOS[topo](), controller=None, switch=sw, link=partial(TCLink, bw=BW), autoSetMacs=False)
     net.addController("c0", controller=RemoteController, ip="127.0.0.1", port=6633)
     net.start()
 
@@ -67,51 +52,49 @@ def run_experiment(args):
     bwm_proc = None
     try:
         # 2. Descoberta: pingAll() para o controlador aprender todas as rotas
-        step_pause(net, "Passo 2: Executar net.pingAll() para descoberta inicial", args.auto)
+        info("*** Executando net.pingAll()...\n")
         net.pingAll()
 
-        # 3. Monitoramento: bwm-ng em background
+        # 3. Monitoramento: inicia bwm-ng em background gravando CSV limpo
         os.makedirs("logs", exist_ok=True)
-        bwm_log = f"logs/bwm_{os.path.basename(args.topology)}_{args.routing}_exp{args.exp}.csv"
-        step_pause(net, f"Passo 3: Iniciar bwm-ng em background ({bwm_log})", args.auto)
-        if shutil.which("bwm-ng"):
-            bwm_proc = subprocess.Popen(
-                ["bwm-ng", "-o", "csv", "-c", "0", "-t", "500", "-u", "bytes", "-T", "rate", "-F", bwm_log],
-                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
-            )
+        bwm_log = f"logs/bwm_{topo}_{routing}_exp{exp}.csv"
+        if os.path.exists(bwm_log):
+            os.remove(bwm_log)
+        bwm_proc = subprocess.Popen(
+            ["bwm-ng", "-o", "csv", "-c", "0", "-t", "500", "-u", "bytes", "-T", "rate", "-F", bwm_log],
+            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+        )
+        time.sleep(1)
 
-        # 4. Estresse (Iperf): servidores + clientes todos-para-todos
-        step_pause(net, f"Passo 4: Subir servidores Iperf e disparar estresse todos-para-todos ({args.size})", args.auto)
+        # 4. Estresse (Iperf): sobe servidores e dispara fluxos todos-para-todos
         for h in net.hosts:
             h.cmd("iperf -s -p 5001 > /dev/null 2>&1 &")
         time.sleep(0.5)
 
         t_start = time.time()
         procs = [
-            src.popen(["iperf", "-c", dst.IP(), "-p", "5001", "-n", args.size], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            src.popen(["iperf", "-c", dst.IP(), "-p", "5001", "-n", SIZE], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
             for src in net.hosts for dst in net.hosts if src != dst
         ]
-        info(f"*** {len(procs)} fluxos Iperf disparados.\n")
+        info(f"*** {len(procs)} fluxos Iperf iniciados (bloco={SIZE}, link={BW}Mbps).\n")
 
-        # 5. Execução do Experimento 1 (FCT) ou Experimento 2 (Falha de Enlace)
-        if args.exp == 2 and args.topology.lower() in FAILURE_LINKS:
-            u, v = FAILURE_LINKS[args.topology.lower()]
-            if args.auto:
-                time.sleep(args.fail_delay)
-            else:
-                step_pause(net, f"Passo 5 (EXP 2): Pressione [ENTER] para derrubar o enlace {u} <-> {v}", False)
-            info(f"*** Derrubando enlace {u} <-> {v}...\n")
+        # 5. Execução do Exp 1 (FCT) ou Exp 2 (queda intencional de enlace no meio do estresse)
+        fail_epoch = ""
+        if exp == 2:
+            u, v = FAILURE_LINKS[topo]
+            info(f"*** [EXP 2] Aguardando {FAIL_DELAY}s para derrubar {u} <-> {v}...\n")
+            time.sleep(FAIL_DELAY)
+            fail_epoch = time.time()
+            info(f"*** [EXP 2] Derrubando enlace {u} <-> {v}!\n")
             net.configLinkStatus(u, v, "down")
 
-        info("*** Aguardando conclusão de todos os fluxos Iperf...\n")
         for p in procs:
             p.wait()
-        save_fct(args.topology, args.routing, args.exp, args.size, time.time() - t_start)
-
-        if not args.auto:
-            step_pause(net, "Passo 6: Finalizado! Digite 'cli' se quiser inspecionar ou [ENTER] para encerrar", False)
+        fct = time.time() - t_start
+        time.sleep(1.5)
+        save_result(topo, routing, exp, fct, fail_epoch)
     finally:
-        # 6. Finalização: encerrar bwm-ng, iperf e parar o Mininet
+        # 6. Finalização: encerra bwm-ng, mata processos Iperf e para o Mininet
         if bwm_proc and bwm_proc.poll() is None:
             bwm_proc.terminate()
             bwm_proc.wait()
@@ -123,10 +106,8 @@ def run_experiment(args):
 if __name__ == "__main__":
     setLogLevel("info")
     parser = argparse.ArgumentParser(description="Experimentos SDN Mininet (Parte 2).")
-    parser.add_argument("--topology", required=True, help="torus, spineleaf ou arquivo .txt")
-    parser.add_argument("--routing", required=True, choices=["ospf", "ecmp"], help="Algoritmo de roteamento")
-    parser.add_argument("--exp", type=int, choices=[1, 2], default=1, help="Experimento 1 (FCT) ou 2 (Falha)")
-    parser.add_argument("--size", default="5M", help="Tamanho por fluxo Iperf (padrão: 5M)")
-    parser.add_argument("--fail-delay", type=int, default=10, help="Segundos antes da falha no modo --auto (padrão: 10)")
-    parser.add_argument("--auto", "--batch", dest="auto", action="store_true", help="Executa sem pausas manuais")
-    run_experiment(parser.parse_args())
+    parser.add_argument("--topology", required=True, choices=["torus", "spineleaf"])
+    parser.add_argument("--routing", required=True, choices=["ospf", "ecmp"])
+    parser.add_argument("--exp", type=int, required=True, choices=[1, 2])
+    args = parser.parse_args()
+    run_experiment(args.topology, args.routing, args.exp)

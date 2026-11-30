@@ -1,6 +1,5 @@
-"""Definições das topologias Mininet: Torus 3x3, Spine-Leaf e Lista de Arestas."""
+"""Definições das topologias da Parte 2: Torus 3x3 e Spine-Leaf."""
 
-import os
 from mininet.topo import Topo
 
 
@@ -14,7 +13,7 @@ def _add_switch_and_host(topo, idx, with_host=True):
 
 
 class TorusTopo(Topo):
-    """Malha 2D Torus 3x3 (9 switches e 9 hosts com bordas fechadas em anel)."""
+    """Malha 2D Torus 3x3: 9 switches e 9 hosts com bordas fechadas em anel."""
 
     def build(self):
         sw = {f"s{i}": _add_switch_and_host(self, i, with_host=True) for i in range(1, 10)}
@@ -40,35 +39,4 @@ class SpineLeafTopo(Topo):
                 self.addLink(sw[f"s{leaf}"], sw[f"s{spine}"])
 
 
-class EdgeListTopo(Topo):
-    """Topologia genérica carregada a partir de um arquivo de lista de arestas (.txt)."""
-
-    def build(self, edge_list_file):
-        edges = []
-        with open(edge_list_file, "r", encoding="utf-8") as f:
-            for line in f:
-                p = line.strip().split()
-                if len(p) >= 2 and not p[0].startswith("#"):
-                    edges.append((p[0], p[1]))
-
-        nomes = sorted({s for edge in edges for s in edge}, key=lambda s: int(s.lstrip("s")) if s.lstrip("s").isdigit() else 0)
-        sw = {}
-        for i, nome in enumerate(nomes, start=1):
-            num = int(nome.lstrip("s")) if nome.lstrip("s").isdigit() else i
-            sw[nome] = _add_switch_and_host(self, num, with_host=True)
-        for u, v in edges:
-            self.addLink(sw[u], sw[v])
-
-
 TOPOS = {"torus": TorusTopo, "spineleaf": SpineLeafTopo}
-topos = {"torus": lambda: TorusTopo(), "spineleaf": lambda: SpineLeafTopo()}
-
-
-def get_topology(name_or_path):
-    """Retorna a instância da topologia pelo nome ('torus'/'spineleaf') ou arquivo .txt."""
-    key = name_or_path.strip().lower()
-    if key in TOPOS:
-        return TOPOS[key]()
-    if os.path.isfile(name_or_path):
-        return EdgeListTopo(edge_list_file=name_or_path)
-    raise ValueError(f"Topologia inválida: '{name_or_path}'. Use 'torus', 'spineleaf' ou um arquivo válido.")
