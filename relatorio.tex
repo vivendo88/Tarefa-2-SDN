@@ -1,44 +1,81 @@
 \documentclass[12pt,a4paper]{article}
 
-\usepackage[utf8]{inputenc}
+% Idioma, codificacao e tipografia
+\usepackage{iftex}
+\ifPDFTeX
+    \usepackage[utf8]{inputenc}
+\fi
 \usepackage[T1]{fontenc}
 \usepackage[brazilian]{babel}
-\usepackage{geometry}
-\geometry{a4paper, margin=2.5cm}
-\usepackage{amsmath}
-\usepackage{booktabs}
-\usepackage{graphicx}
-\usepackage{float}
-\usepackage{xcolor}
-\usepackage{tikz}
-\usepackage{caption}
-\usepackage{listings}
-\usepackage{xurl}
-\usepackage[hidelinks]{hyperref}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{setspace}
+\onehalfspacing
 
-% Evita quebras feias de identificadores monoespacados e palavras na margem direita
+% Layout
+\usepackage[a4paper, left=2.5cm, right=2.5cm, top=2.5cm, bottom=2.5cm]{geometry}
 \emergencystretch=2.5em
 
-% Estilo das legendas (Figura X --- ..., Tabela X --- ..., Listagem X --- ...)
+% Matematica e unidades SI (virgula decimal em PT-BR)
+\usepackage{amsmath,amssymb}
+\usepackage[locale=DE]{siunitx}
+\DeclareSIUnit\Mbps{Mbps}
+\DeclareSIUnit\MB{MB}
+\DeclareSIUnit\Mbit{Mbit}
+
+% Figuras, diagramas e tabelas
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{float}
+\usepackage{tikz}
+\usepackage[font=small, labelfont=bf]{caption}
+\usepackage{subcaption}
+\usepackage{enumitem}
+
+% Espacamento confortavel em tabelas (padrao autoral)
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.35}
+
+% Estilo das legendas
 \DeclareCaptionLabelSeparator{emdash}{ --- }
-\captionsetup{labelsep=emdash, labelfont=bf, font=small}
+\captionsetup{labelsep=emdash}
+
+% Codigo-fonte com estilo autoral CStyle adaptado para Python/Bash/Logs
+\usepackage{xcolor}
+\usepackage{listings}
 \renewcommand{\lstlistingname}{Listagem}
 
-% Configuracao para exibicao de blocos de codigo e logs
-\lstset{
-    basicstyle=\ttfamily\footnotesize,
-    backgroundcolor=\color{gray!8},
-    frame=single,
-    rulecolor=\color{black!60},
+\definecolor{mGreen}{rgb}{0,0.6,0}
+\definecolor{mGray}{rgb}{0.5,0.5,0.5}
+\definecolor{mPurple}{rgb}{0.58,0,0.82}
+\definecolor{backgroundColour}{rgb}{0.95,0.95,0.92}
+
+\lstdefinestyle{CStyle}{
+    backgroundcolor=\color{backgroundColour},
+    commentstyle=\color{mGreen},
+    keywordstyle=\color{magenta},
+    numberstyle=\tiny\color{mGray},
+    stringstyle=\color{mPurple},
+    basicstyle=\footnotesize\ttfamily,
+    breakatwhitespace=false,
     breaklines=true,
     captionpos=b,
-    showstringspaces=false,
-    columns=flexible,
     keepspaces=true,
-    inputencoding=utf8,
-    extendedchars=true,
+    numbers=left,
+    numbersep=5pt,
+    showspaces=false,
+    showstringspaces=false,
+    showtabs=false,
+    tabsize=2,
+    language=Python,
     literate={á}{{\'a}}1 {ã}{{\~a}}1 {â}{{\^a}}1 {é}{{\'e}}1 {ê}{{\^e}}1 {í}{{\'i}}1 {ó}{{\'o}}1 {ô}{{\^o}}1 {õ}{{\~o}}1 {ú}{{\'u}}1 {ç}{{\c{c}}}1 {Á}{{\'A}}1 {É}{{\'E}}1 {Í}{{\'I}}1 {Ó}{{\'O}}1 {Ú}{{\'U}}1 {Ç}{{\c{C}}}1
 }
+
+% Links e referencias (carregar por ultimo)
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
 
 \begin{document}
 
@@ -64,40 +101,41 @@
 
 % ================= 1. INTRODUÇÃO =================
 \section{Introdução}
+\label{sec:introducao}
 
-\noindent\textbf{Repositório do Projeto no GitHub:}\\
+\noindent\textbf{Repositório Público no GitHub:}\\
 \url{https://github.com/vivendo88/Tarefa-2-SDN}
 
-\vspace{0.4cm}
+\vspace{0.3cm}
 
-Este relatório técnico apresenta a fundamentação, a arquitetura de implementação e a análise quantitativa e qualitativa dos experimentos realizados na \textbf{Parte~2} do trabalho de Redes Definidas por Software (SDN), intitulada \textbf{Roteamento Dinâmico (OSPF/ECMP), Tolerância a Falhas e Análise de Desempenho}. Esta etapa dá continuidade direta à Parte~1 (Descoberta de Topologias de Rede com Mininet, Ryu e NetworkX), evoluindo o controlador SDN baseado em OpenFlow~1.3 de um mapeador passivo/ativo de topologias para um plano de controle completo, capaz de calcular rotas por múltiplos caminhos, instalar regras de encaminhamento nos switches e reagir de maneira autônoma à queda de enlaces físicos em tempo real.
+As Redes Definidas por Software (SDN, do inglês \textit{Software-Defined Networking}) constituem uma arquitetura que separa o plano de controle do plano de dados, concentrando o cálculo de rotas e o gerenciamento da topologia em um controlador centralizado. Isso se deve à necessidade de oferecer visibilidade global da rede, controle programável via OpenFlow~1.3 e reação rápida a eventos físicos de enlace.
 
-O objetivo central do trabalho consiste em conceber e automatizar um ambiente experimental reprodutível capaz de avaliar comparativamente os algoritmos de roteamento \textbf{OSPF} (menor caminho único) e \textbf{ECMP} (\textit{Equal-Cost Multi-Path}, balanceamento entre múltiplos menores caminhos por função hash) sobre duas topologias clássicas de rede --- \textbf{Malha 2D Torus $3\times 3$} e \textbf{Spine-Leaf} (datacenter) --- em dois regimes experimentais distintos:
+Em topologias redundantes, o balanceamento de carga entre múltiplos caminhos mínimos --- por meio do algoritmo ECMP (\textit{Equal-Cost Multi-Path}) em comparação ao OSPF (\textit{Open Shortest Path First}) --- e a recuperação rápida frente à queda de enlaces são fatores determinantes para o desempenho. É nessa aplicação que o ambiente automatizado da Parte~2 é avaliado, integrando \textbf{NetworkX}, \textbf{Iperf}, \textbf{Bwm-ng} e \textbf{Matplotlib} sobre \textbf{Mininet} e \textbf{Ryu}.
 
-\begin{enumerate}
-    \item \textbf{Experimento 1 (FCT Clássico em Operação Normal):} submete a rede a um estresse de tráfego TCP ``todos-para-todos'' via \texttt{iperf} com blocos fixos de 5~MB por fluxo sobre enlaces limitados a 10~Mbps, medindo o Tempo Total de Conclusão de Fluxos (\textit{Flow Completion Time} --- FCT) e o balanceamento da vazão entre todos os switches.
-    \item \textbf{Experimento 2 (Tolerância e Reação a Falhas de Enlace):} reproduz a mesma carga de estresse, porém injeta intencionalmente a queda de um enlace de núcleo no pico da transmissão (\texttt{s4 <-> s5} na topologia Torus $3\times 3$ e \texttt{s3 <-> s1} na topologia Spine-Leaf), avaliando a detecção imediata via \texttt{EventOFPPortStatus}, a remoção de fluxos obsoletos (\texttt{OFPFC\_DELETE}), o recálculo automático de rotas e o tempo de convergência da vazão agregada.
-\end{enumerate}
-
-O ecossistema experimental integra o emulador \textbf{Mininet} com switches \textbf{Open vSwitch (OVS)} em OpenFlow~1.3, o controlador \textbf{Ryu 4.34} em ambiente virtual Python~3.9, a biblioteca de grafos \textbf{NetworkX 2.8.8}, o gerador de tráfego \textbf{Iperf}, o monitor de interfaces \textbf{Bwm-ng} e a biblioteca \textbf{Matplotlib 3.7.5} para a geração dos gráficos analíticos.
-
-% ================= 2. ARQUITETURA =================
-\section{Arquitetura da Solução e Implementação}
-
-A arquitetura do projeto foi organizada de forma modular em quatro scripts Python principais --- \texttt{topologies.py}, \texttt{topo\_discover.py}, \texttt{fctmain.py} e \texttt{plot\_results.py} --- além do orquestrador em shell \texttt{run\_test\_\allowbreak{}battery.sh}, responsável por executar a matriz completa de 8 cenários (2 topologias $\times$ 2 algoritmos $\times$ 2 experimentos) e consolidar os logs e gráficos.
-
-\subsection{Topologias de Teste Fixas (\texttt{topologies.py})}
-
-O módulo \texttt{topologies.py} define programaticamente as duas topologias em subclasses de \texttt{mininet.topo.Topo}, atribuindo DPIDs hexadecimais determinísticos (\texttt{0000000000000001} a \texttt{0000000000000009}), endereços IP sequenciais na sub-rede \texttt{10.0.0.0/24} e endereços MAC padronizados (\texttt{00:00:00:00:00:XX}) por meio da função auxiliar \texttt{\_add\_switch\_and\_host}.
-
+Nesse relatório, serão apresentados exclusivamente os artefatos e análises exigidos na Parte~2, organizados de modo a facilitar a verificação de cada requisito:
 \begin{itemize}
-    \item \textbf{Topologia 1 --- Malha 2D Torus $3\times 3$ (\texttt{TorusTopo}):} composta por \textbf{9 switches} (\texttt{s1} a \texttt{s9}) e \textbf{9 hosts} (\texttt{h1} a \texttt{h9}, com IPs \texttt{10.0.0.1} a \texttt{10.0.0.9}, cada qual conectado à porta~1 de seu respectivo switch). Os switches formam uma grade $3\times 3$ cujas bordas horizontais e verticais se fecham em anel (\textit{wrap-around}), totalizando \textbf{18 enlaces físicos inter-switch} (\textbf{36 enlaces direcionais} no grafo LLDP), onde cada switch possui grau~4 no núcleo e múltiplos caminhos mínimos simétricos. No estresse todos-para-todos, são instanciados $9 \times 8 = \textbf{72}$ fluxos TCP simultâneos. No Experimento~2, derruba-se o enlace central \texttt{s4 <-> s5}.
-    \item \textbf{Topologia 2 --- Datacenter Spine-Leaf (\texttt{SpineLeafTopo}):} composta por \textbf{2 switches Spine} no núcleo (\texttt{s1} e \texttt{s2}, sem hosts acoplados) e \textbf{6 switches Leaf} na borda (\texttt{s3} a \texttt{s8}), cada qual conectado a um host (\texttt{h3} a \texttt{h8}, com IPs \texttt{10.0.0.3} a \texttt{10.0.0.8}). Cada switch Leaf possui ligação direta com ambos os Spines, totalizando \textbf{12 enlaces físicos inter-switch} (\textbf{24 enlaces direcionais} no grafo LLDP), sem interligações diretas entre Spines ou entre Leafs. Assim, qualquer par de hosts possui exatamente \textbf{dois caminhos mínimos disjuntos} de comprimento 2 saltos (via \texttt{s1} ou via \texttt{s2}). O estresse todos-para-todos gera $6 \times 5 = \textbf{30}$ fluxos TCP simultâneos. No Experimento~2, derruba-se o enlace \texttt{s3 <-> s1}.
+    \item \textbf{Seção~\ref{sec:arquitetura}:} modelagem das topologias fixas (Torus $3\times 3$ e Spine-Leaf), grafo direcionado no NetworkX, funções do controlador (\texttt{get\_route\_ecmp}, \texttt{find\_route}, \texttt{install\_path}, \texttt{add\_flow}, \texttt{EventOFPPortStatus} e \texttt{OFPFC\_DELETE}) e rotina automatizada do script \texttt{fctmain.py}.
+    \item \textbf{Seção~\ref{sec:resultados}:} validação da bateria de 8 execuções ($2 \text{ topologias} \times 2 \text{ métodos} \times 2 \text{ experimentos}$), gráfico de barras de FCT (\textit{Flow Completion Time}) do Experimento~1, gráficos de linha ``Vazão vs.\ Tempo'' com todos os switches simultaneamente em ambos os experimentos e análise da queda e recuperação de enlaces no Experimento~2.
+    \item \textbf{Seções~\ref{sec:discussao} a~\ref{sec:referencias}:} discussão acadêmica sobre gargalos, OSPF vs.\ ECMP e eficiência na recuperação de rotas, conclusão e referências do repositório público no GitHub.
 \end{itemize}
 
-A Figura~\ref{fig:diagramas_topologias} ilustra esquematicamente as duas topologias, destacando em vermelho tracejado os enlaces removidos no Experimento~2.
+% ================= 2. ARQUITETURA DA SOLUÇÃO E IMPLEMENTAÇÃO =================
+\section{Arquitetura da Solução e Implementação}
+\label{sec:arquitetura}
 
-\begin{figure}[H]
+Nessa seção serão apresentadas as topologias fixas de teste, a lógica do controlador SDN em OpenFlow~1.3 e o script Mininet unificado que automatiza os Experimentos~1 e~2.
+
+\subsection{Topologias de Teste Fixas (\texttt{topologies.py})}
+\label{sec:topologias}
+
+O módulo \texttt{topologies.py} define as duas topologias fixas exigidas para as 8 execuções da Parte~2, ilustradas na Figura~\ref{fig:diagramas-topologias} e resumidas na Tabela~\ref{tab:topologias}:
+
+\begin{itemize}
+    \item \textbf{Topologia 1 --- Malha 2D Torus $3\times 3$ (\texttt{TorusTopo}):} possui 9 switches (\texttt{s1} a \texttt{s9}) e 9 hosts (\texttt{h1} a \texttt{h9}), dispostos em grade $3\times 3$ com extremidades horizontais e verticais fechadas em anel (\textit{wrap-around}), totalizando 18 enlaces físicos bidirecionais (36 direcionais). No estresse todos-para-todos, são gerados $9 \times 8 = 72$ fluxos TCP simultâneos. No Experimento~2, derruba-se o enlace \texttt{s4 <-> s5}.
+    \item \textbf{Topologia 2 --- Spine-Leaf (\texttt{SpineLeafTopo}):} possui 2 switches \textit{Spine} no núcleo (\texttt{s1} e \texttt{s2}, sem hosts) e 6 switches \textit{Leaf} na borda (\texttt{s3} a \texttt{s8}, conectados aos hosts \texttt{h3} a \texttt{h8}). Cada \textit{Leaf} conecta-se diretamente a ambos os \textit{Spines} (12 enlaces físicos bidirecionais, sem ligações entre \textit{Spines} nem entre \textit{Leafs}), garantindo dois caminhos mínimos de igual distância. O estresse todos-para-todos gera $6 \times 5 = 30$ fluxos TCP simultâneos e, no Experimento~2, derruba-se o enlace \texttt{s3 <-> s1}.
+\end{itemize}
+
+\begin{figure}[htbp]
     \centering
     \begin{minipage}[b]{0.47\textwidth}
         \centering
@@ -108,7 +146,6 @@ A Figura~\ref{fig:diagramas_topologias} ilustra esquematicamente as duas topolog
             wrap/.style={draw=gray!75, dashed, thin},
             fail/.style={draw=red!85!black, ultra thick, dashed}
         ]
-            % Grade 3x3
             \node[sw] (s1) at (0, 3.2) {s1};
             \node[sw] (s2) at (2.1, 3.2) {s2};
             \node[sw] (s3) at (4.2, 3.2) {s3};
@@ -119,7 +156,6 @@ A Figura~\ref{fig:diagramas_topologias} ilustra esquematicamente as duas topolog
             \node[sw] (s8) at (2.1, 0) {s8};
             \node[sw] (s9) at (4.2, 0) {s9};
 
-            % Enlaces internos
             \draw[link] (s1)--(s2) (s2)--(s3);
             \draw[fail] (s4)--(s5) node[midway, above, font=\scriptsize\bfseries, text=red!80!black] {falha};
             \draw[link] (s5)--(s6);
@@ -128,7 +164,6 @@ A Figura~\ref{fig:diagramas_topologias} ilustra esquematicamente as duas topolog
             \draw[link] (s2)--(s5) (s5)--(s8);
             \draw[link] (s3)--(s6) (s6)--(s9);
 
-            % Enlaces wrap-around (anel)
             \draw[wrap] (s1) to[bend left=22] (s3);
             \draw[wrap] (s4) to[bend left=22] (s6);
             \draw[wrap] (s7) to[bend right=22] (s9);
@@ -152,19 +187,16 @@ A Figura~\ref{fig:diagramas_topologias} ilustra esquematicamente as duas topolog
             link/.style={draw=black!65, thick},
             fail/.style={draw=red!85!black, ultra thick, dashed}
         ]
-            % Spines
             \node[spine] (s1) at (1.5, 3.0) {s1};
             \node[spine] (s2) at (4.5, 3.0) {s2};
             \node[font=\scriptsize\bfseries, text=blue!75!black] at (3.0, 3.6) {Spines (Núcleo)};
 
-            % Leafs e Hosts
             \foreach \i/\x in {3/0, 4/1.2, 5/2.4, 6/3.6, 7/4.8, 8/6.0} {
                 \node[leaf] (s\i) at (\x, 1.1) {s\i};
                 \node[host] (h\i) at (\x, 0.0) {h\i};
                 \draw[link] (s\i)--(h\i);
             }
 
-            % Conexoes bipartidas (s3-s1 destacado como falha)
             \draw[fail] (s3)--(s1) node[midway, left=1pt, font=\scriptsize\bfseries, text=red!80!black] {falha};
             \draw[link] (s3)--(s2);
             \foreach \i in {4,5,6,7,8} {
@@ -176,41 +208,14 @@ A Figura~\ref{fig:diagramas_topologias} ilustra esquematicamente as duas topolog
         \vspace{0.1cm}
         {\small (b) Datacenter Spine-Leaf (falha em \texttt{s3 <-> s1})}
     \end{minipage}
-    \caption{Esquema estrutural das duas topologias de teste fixas com destaque para os enlaces derrubados no Experimento~2.}
-    \label{fig:diagramas_topologias}
+    \caption{Esquema estrutural das duas topologias fixas da Parte~2 e dos enlaces derrubados no Experimento~2.}
+    \label{fig:diagramas-topologias}
 \end{figure}
-
-\begin{lstlisting}[language=Python, caption={Definição das topologias Torus $3\times 3$ e Spine-Leaf em \texttt{topologies.py}.}]
-class TorusTopo(Topo):
-    def build(self):
-        sw = {
-            f"s{i}": _add_switch_and_host(self, i, with_host=True)
-            for i in range(1, 10)
-        }
-        links = [
-            ("s1", "s2"), ("s2", "s3"), ("s3", "s1"),
-            ("s4", "s5"), ("s5", "s6"), ("s6", "s4"),
-            ("s7", "s8"), ("s8", "s9"), ("s9", "s7"),
-            ("s1", "s4"), ("s4", "s7"), ("s7", "s1"),
-            ("s2", "s5"), ("s5", "s8"), ("s8", "s2"),
-            ("s3", "s6"), ("s6", "s9"), ("s9", "s3"),
-        ]
-        for u, v in links:
-            self.addLink(sw[u], sw[v])
-
-class SpineLeafTopo(Topo):
-    def build(self):
-        sw = {
-            f"s{i}": _add_switch_and_host(self, i, with_host=(i >= 3))
-            for i in range(1, 9)
-        }
-        for leaf in range(3, 9):
-            for spine in (1, 2):
-                self.addLink(sw[f"s{leaf}"], sw[f"s{spine}"])
-\end{lstlisting}
 
 \begin{table}[htbp]
     \centering
+    \caption{Resumo estrutural das topologias fixas instanciadas em \texttt{topologies.py}.}
+    \label{tab:topologias}
     \small
     \begin{tabular}{lcccc}
         \toprule
@@ -220,31 +225,14 @@ class SpineLeafTopo(Topo):
         Spine-Leaf & 8 (2S + 6L) / 6 (\texttt{h3}--\texttt{h8}) & 12 / 24 & 30 ($6\times 5$) & \texttt{s3 <-> s1} \\
         \bottomrule
     \end{tabular}
-    \caption{Resumo estrutural das topologias instanciadas em \texttt{topologies.py}.}
-    \label{tab:topologias}
 \end{table}
 
 \subsection{Controlador SDN, Roteamento OSPF/ECMP e Tolerância a Falhas (\texttt{topo\_discover.py})}
+\label{sec:controlador}
 
-O controlador \texttt{topo\_discover.py} estende a aplicação OpenFlow~1.3 desenvolvida na Parte~1, mantendo cinco estruturas de estado em memória: o grafo direcionado \texttt{self.net} (\texttt{nx.DiGraph}), o dicionário de canais OpenFlow \texttt{self.datapaths}, o conjunto de portas inter-switch \texttt{self.switch\_ports}, a tabela de hosts \texttt{self.hosts} e o modo de roteamento ativo \texttt{self.routing\_mode} (\texttt{"ospf"} ou \texttt{"ecmp"}, recebido via argumento \texttt{--routing} e propagado via variável de ambiente \texttt{ROUTING\_ALGO} ao inicializar o \texttt{ryu-manager --observe-links}).
+O controlador Ryu desenvolvido em \texttt{topo\_discover.py} opera sobre OpenFlow~1.3 e instancia em tempo de execução um grafo direcionado \texttt{self.net = nx.DiGraph()}, alimentado dinamicamente pela descoberta de switches e enlaces (\texttt{--observe-links}, \texttt{get\_switch} e \texttt{get\_link}). Com base nessa estrutura, implementam-se integralmente as funções exigidas na especificação técnica: \texttt{get\_route\_ecmp()}, \texttt{find\_route()}, \texttt{install\_path()}, \texttt{add\_flow()} e o tratamento de falhas via \texttt{EventOFPPortStatus} e \texttt{OFPFC\_DELETE} (Listagem~\ref{lst:topo-discover}).
 
-O funcionamento do plano de controle divide-se em quatro mecanismos integrados:
-
-\begin{enumerate}
-    \item \textbf{Descoberta Dinâmica e Grafo Direcionado:} no handshake inicial (\texttt{EventOFP\allowbreak{}SwitchFeatures}), o controlador registra o switch e instala a regra \textit{Table-Miss} (prioridade~0, sem \textit{cookie} de roteamento) enviando pacotes desconhecidos ao controlador. Nos eventos \texttt{EventSwitchEnter} e \texttt{EventLinkAdd} (alimentados pelos quadros LLDP da flag \texttt{--observe-links}), o método \texttt{\_sync\_topology\_graph()} consulta \texttt{get\_switch()} e \texttt{get\_link()}, reconstruindo \texttt{self.net} com metadados de porta (\texttt{src\_port}, \texttt{dst\_port}) em cada aresta e registrando as portas inter-switch em \texttt{self.switch\_ports}.
-
-    \item \textbf{Roteamento OSPF e ECMP (\texttt{find\_route} e \texttt{get\_route\_\allowbreak{}ecmp}):} ao receber pacotes IPv4 ou ARP em \texttt{\_packet\_in\_handler}, o controlador aprende novos hosts exclusivamente em portas de borda (\texttt{(dp.id, in\_port) not in self.switch\_ports}) e, caso o destino ainda seja desconhecido em requisições ARP, aplica \texttt{\_flood\_to\_edge\_ports()} --- inundando somente portas conectadas a hosts e prevenindo tempestades de \textit{broadcast} em topologias com ciclos. Quando origem e destino estão mapeados, \texttt{find\_route(switch\_in, switch\_out, method)} seleciona a rota:
-    \begin{itemize}
-        \item \textbf{OSPF:} executa \texttt{nx.shortest\_path(self.net, switch\_in, switch\_out)}, retornando sempre o primeiro menor caminho encontrado na busca em largura sobre a lista de adjacência do grafo.
-        \item \textbf{ECMP:} enumera todos os menores caminhos empatados com \texttt{nx.all\_\allowbreak{}shortest\_\allowbreak{}paths(self.net, switch\_in, switch\_out)} e delega a seleção determinística à função \texttt{get\_route\_ecmp(switch\_in, switch\_out, paths)}, baseada em \texttt{hash(switch\_in + switch\_out) \% len(paths)} sobre \texttt{sorted(paths)}.
-    \end{itemize}
-
-    \item \textbf{Instalação Proativa de Fluxos (\texttt{install\_path} e \texttt{add\_flow}):} uma vez determinado o caminho, \texttt{install\_path()} percorre os switches do destino para a origem instalando regras de prioridade~10 marcadas com \texttt{cookie=0x100} tanto para tráfego IPv4 (\texttt{ETH\_TYPE\_IP}) quanto para ARP (\texttt{ETH\_TYPE\_ARP}). Em seguida, o pacote original que motivou o \texttt{PacketIn} é devolvido ao switch por \texttt{OFPPacketOut} apontando para \texttt{OFPP\_TABLE}, garantindo o imediato encaminhamento em hardware/OVS sem perda do primeiro quadro.
-
-    \item \textbf{Tolerância Imediata a Falhas (\texttt{EventOFPPortStatus} e \texttt{OFPFC\_DELETE}):} em vez de aguardar a expiração de temporizadores LLDP (que introduziriam segundos de latência), o handler \texttt{\_port\_status\_handler()} intercepta instantaneamente notificações OpenFlow de queda de porta (\texttt{OFPPR\_DELETE}, \texttt{OFPPS\_LINK\_DOWN} ou \texttt{OFPPC\_PORT\_\allowbreak{}DOWN}). Ao localizar o vizinho correspondente àquela porta em \texttt{self.net}, remove ambas as arestas direcionais $(u, v)$ e $(v, u)$ e invoca \texttt{\_clear\_routing\_flows()}, enviando \texttt{OFPFlowMod} com comando \texttt{OFPFC\_DELETE} filtrado por \texttt{cookie=0x100} e \texttt{cookie\_mask=0xFFFFFFFFFFFFFFFF} a todos os switches. Dessa forma, todas as rotas potencialmente afetadas são limpas instantaneamente enquanto a regra \textit{Table-Miss} permanece intacta, forçando o próximo pacote TCP a subir via \texttt{PacketIn} e acionar a instalação imediata de uma rota alternativa válida.
-\end{enumerate}
-
-\begin{lstlisting}[language=Python, caption={Cálculo de rotas OSPF/ECMP e tratamento imediato de falhas em \texttt{topo\_discover.py}.}]
+\begin{lstlisting}[style=CStyle, caption={Implementação de \texttt{get\_route\_ecmp()}, \texttt{find\_route()} e tratamento de \texttt{EventOFPPortStatus} em \texttt{topo\_discover.py}.}, label={lst:topo-discover}]
 def get_route_ecmp(switch_in, switch_out, paths):
     if paths:
         hash_val = hash(switch_in + switch_out)
@@ -291,120 +279,100 @@ def _port_status_handler(self, ev):
         self._clear_routing_flows()
 \end{lstlisting}
 
+A função \texttt{get\_route\_\allowbreak{}ecmp} é responsável por escolher deterministicamente uma rota dentre todos os caminhos mínimos empatados. São recebidos os identificadores \texttt{switch\_in}, \texttt{switch\_out} e a lista \texttt{paths}. Primeiramente, verifica-se se \texttt{paths} não está vazia; em seguida, calcula-se \texttt{hash(switch\_in + switch\_out) \% len(paths)} para indexar \texttt{sorted(paths)}. Do contrário, é retornado \texttt{None}.
+
+A função \texttt{find\_route} é responsável por determinar a rota no grafo \texttt{self.net} conforme o método selecionado (\texttt{"ospf"} ou \texttt{"ecmp"}). Primeiramente, se origem e destino estiverem no mesmo switch, retorna-se \texttt{[switch\_in]}. Em seguida, no modo ECMP são obtidos todos os menores caminhos por \texttt{nx.all\_\allowbreak{}shortest\_\allowbreak{}paths()} e a escolha é delegada a \texttt{get\_route\_ecmp()}; do contrário (modo OSPF), retorna-se o primeiro menor caminho encontrado por \texttt{nx.shortest\_path()}. Por fim, se não houver caminho disponível, retorna-se \texttt{None}.
+
+Com a rota definida, \texttt{install\_path()} percorre os switches do destino para a origem e chama \texttt{add\_flow()} para instalar proativamente as regras OpenFlow~1.3 (prioridade~10 e \texttt{cookie=0x100}) para IPv4 e ARP ao longo de todo o caminho.
+
+Já a função \texttt{\_port\_status\_handler} é responsável pela tolerância automática a falhas ao interceptar o evento \texttt{EventOFPPortStatus}. Primeiramente, verifica-se se a porta reportada sofreu queda física ou administrativa (\texttt{OFPPR\_DELETE}, \texttt{OFPPS\_LINK\_DOWN} ou \texttt{OFPPC\_PORT\_\allowbreak{}DOWN}). Em seguida, localiza-se o vizinho associado àquela porta em \texttt{self.net}, removem-se ambas as arestas direcionais do enlace rompido e invoca-se \texttt{\_clear\_routing\_flows()}, que envia mensagens \texttt{OFPFlowMod} com comando \texttt{OFPFC\_DELETE} filtradas por \texttt{cookie=0x100}. Dessa forma, os fluxos rompidos são limpos imediatamente, preservando a regra \textit{Table-Miss} e permitindo o recálculo instantâneo de novas rotas.
+
 \subsection{Automação Experimental e Coleta de Métricas (\texttt{fctmain.py} e \texttt{plot\_results.py})}
+\label{sec:automacao}
 
-O script unificado \texttt{fctmain.py} automatiza o ciclo completo de cada cenário recebendo os argumentos \texttt{--topology}, \texttt{--routing} e \texttt{--exp}, conforme interface especificada no enunciado:
+O script Mininet único \texttt{fctmain.py} recebe via linha de comando a topologia, o algoritmo de roteamento e o experimento desejado, atendendo exatamente à interface especificada (Listagem~\ref{lst:cli}).
 
-\begin{lstlisting}[language=bash, caption={Exemplos de invocação do script unificado \texttt{fctmain.py} via linha de comando.}]
+\begin{lstlisting}[style=CStyle, language=bash, caption={Invocação do script unificado \texttt{fctmain.py} via linha de comando.}, label={lst:cli}]
 sudo python3 fctmain.py --topology torus --routing ecmp --exp 1
 sudo python3 fctmain.py --topology spineleaf --routing ospf --exp 2
 \end{lstlisting}
 
-Sua rotina executa seis fases sequenciais: (1) instanciação da topologia com \texttt{OVSKernelSwitch(protocols="OpenFlow13")} e enlaces \texttt{TCLink(bw=10)} (10~Mbps), além da desativação de IPv6 via \texttt{sysctl} em todos os hosts e switches para evitar ruído de pacotes ICMPv6/NDP; (2) envio de \textit{Gratuitous ARP} (\texttt{arping -U}) seguido de \texttt{net.pingAll()} para pré-aquecimento e validação de conectividade 100\%; (3) início da captura passiva com \texttt{bwm-ng} em formato CSV a cada 500~ms registrando taxas em bytes/s; (4) disparo dos servidores \texttt{iperf -s -p 5001} e dos fluxos clientes todos-para-todos (\texttt{iperf -c <dst> -p 5001 -n 5M}); (5) aguardo da conclusão natural no Experimento~1 ou, no Experimento~2, espera de \texttt{FAIL\_DELAY = 12\,s} seguida de \texttt{net.configLinkStatus(u, v, "down")} com registro do instante exato da falha (\texttt{fail\_epoch}); e (6) cálculo do FCT total, gravação em \texttt{logs/\allowbreak{}fct\_results.csv} e encerramento limpo dos processos.
+Em cada uma das 8 execuções (automatizadas em lote por \texttt{run\_test\_\allowbreak{}battery.sh}), o script \texttt{fctmain.py} executou os seis passos obrigatórios da rotina experimental:
 
-A Tabela~\ref{tab:parametros} sumariza todos os parâmetros experimentais configurados na bateria automatizada pelo script \texttt{run\_test\_battery.sh}.
+\begin{itemize}
+    \item \textbf{Passo 1 (Inicialização):} instanciou-se a topologia escolhida com switches OpenFlow~1.3 e enlaces limitados a \SI{10}{\Mbps} (\texttt{TCLink(bw=10)}), e desabilitou-se o tráfego IPv6 via \texttt{sysctl} em todos os hosts e switches.
+    \item \textbf{Passo 2 (Descoberta):} aguardou-se a inicialização do controlador e executou-se \texttt{net.pingAll()} para que todas as rotas iniciais fossem aprendidas com \SI{0}{\percent} de perda.
+    \item \textbf{Passo 3 (Monitoramento):} iniciou-se a captura passiva de vazão com \texttt{bwm-ng} em \textit{background} gravando taxas em CSV a cada \SI{500}{\milli\second} (\texttt{-t 500 -u bytes -T rate}).
+    \item \textbf{Passo 4 (Estresse \texttt{iperf}):} iniciaram-se servidores \texttt{iperf -s} em todos os hosts e dispararam-se clientes \texttt{iperf} ``todos-para-todos'' com blocos fixos de \SI{5}{\MB} por fluxo (\texttt{-n 5M}).
+    \item \textbf{Passo 5 (Execução do Experimento 1 ou 2):} sob \texttt{--exp 1} (FCT clássico), aguardou-se a conclusão natural de todos os fluxos sem falhas; já sob \texttt{--exp 2} (reação a falhas), aguardou-se \SI{12}{\second} (com a vazão no pico) e derrubou-se o enlace de núcleo via \texttt{net.configLinkStatus(u, v, "down")} (\texttt{s4 <-> s5} no Torus; \texttt{s3 <-> s1} no Spine-Leaf).
+    \item \textbf{Passo 6 (Finalização):} aguardou-se o término de todos os fluxos, registrou-se o FCT total em \texttt{logs/\allowbreak{}fct\_results.csv} e encerraram-se os processos residuais (\texttt{iperf}, \texttt{bwm-ng}) e o Mininet.
+\end{itemize}
+
+Todos os parâmetros configurados na bateria experimental foram resumidos na Tabela~\ref{tab:parametros}. Ao final das 8 execuções, executou-se o script \texttt{plot\_results.py} (Matplotlib) para converter as taxas de saída de cada switch de Bytes/s para Mbps a partir dos logs do \texttt{bwm-ng} e gerar os 8 gráficos de linha (marcando o instante da falha no Experimento~2) e o gráfico de barras de FCT do Experimento~1.
 
 \begin{table}[htbp]
     \centering
+    \caption{Parâmetros experimentais configurados em \texttt{fctmain.py}.}
+    \label{tab:parametros}
     \small
-    \begin{tabular}{ll}
+    \renewcommand{\arraystretch}{1.5}
+    \begin{tabularx}{\textwidth}{>{\bfseries}lX}
         \toprule
-        \textbf{Parâmetro} & \textbf{Valor / Configuração} \\
+        Parâmetro & \textbf{Valor / Configuração} \\
         \midrule
-        Protocolo / Controlador & OpenFlow 1.3 (\texttt{OVSKernelSwitch}) / Ryu 4.34 (\texttt{127.0.0.1:6633}) \\
-        Capacidade dos enlaces & 10~Mbps via \texttt{TCLink} em todos os enlaces (host--switch e switch--switch) \\
-        Tráfego de estresse & \texttt{iperf} TCP todos-para-todos, blocos de 5~MB por fluxo (porta 5001) \\
-        Monitoramento (\texttt{bwm-ng}) & Intervalo de 500~ms (\texttt{-t 500}), taxa de saída ($\text{bytes\_out/s} \to \text{Mbps}$) \\
-        Injeção de falha (Exp 2) & \texttt{FAIL\_DELAY = 12\,s} após início do estresse (\texttt{configLinkStatus(..., "down")}) \\
+        Protocolo / Controlador & OpenFlow 1.3 (\texttt{OVSKernelSwitch}) e Ryu 4.34 (\texttt{127.0.0.1:6633}) \\
+        Capacidade dos enlaces & \SI{10}{\Mbps} via \texttt{TCLink} (enlaces host--switch e switch--switch) \\
+        Tráfego de estresse & \texttt{iperf} TCP todos-para-todos, blocos de \SI{5}{\MB} por fluxo (porta 5001) \\
+        Monitoramento (\texttt{bwm-ng}) & Intervalo de \SI{500}{\milli\second} (\texttt{-t 500}); taxa de saída ($\text{bytes\_out/s} \to \text{Mbps}$) \\
+        Injeção de falha (Exp 2) & Após \SI{12}{\second} (\texttt{FAIL\_DELAY}) usando \texttt{net.configLinkStatus(u, v, "down")} \\
         Algoritmos avaliados & \texttt{ospf} (\texttt{nx.shortest\_path}) e \texttt{ecmp} (\texttt{nx.all\_shortest\_paths} + hash) \\
         Matriz experimental & 8 cenários (2 topologias $\times$ 2 algoritmos $\times$ 2 experimentos) \\
         \bottomrule
-    \end{tabular}
-    \caption{Parâmetros experimentais configurados em \texttt{fctmain.py} e \texttt{run\_test\_battery.sh}.}
-    \label{tab:parametros}
+    \end{tabularx}
 \end{table}
 
-Ao término dos 8 cenários, \texttt{plot\_results.py} analisa os arquivos CSV gerados pelo \texttt{bwm-ng} (\texttt{logs/bwm\_<topo>\_<routing>\_exp<1|2>.csv}), filtrando as interfaces dos switches pela expressão regular \verb|^(s\d+)-eth\d+$|, agrega a taxa de saída (\texttt{bytes\_out}) de todas as portas de cada switch em intervalos de 0,5~s convertidos para Mbps ($\text{Mbps} = \text{bytes\_out} \times 8 / 10^6$), marca o instante exato da falha no Experimento~2 a partir do campo \texttt{fail\_epoch} de \texttt{logs/\allowbreak{}fct\_results.csv} e exporta os 9 gráficos em alta resolução (150~DPI) para o diretório \texttt{graficos/}.
-
-% ================= 3. VALIDAÇÃO E RESULTADOS =================
+% ================= 3. VALIDAÇÃO EXPERIMENTAL, LOGS E RESULTADOS =================
 \section{Validação Experimental, Logs de Execução e Resultados}
+\label{sec:resultados}
 
-Todos os 8 cenários foram executados de forma automatizada por meio do script \texttt{run\_test\_\allowbreak{}battery.sh}, gerando logs completos do Mininet (\texttt{logs/mininet\_*.log}), do controlador Ryu (\texttt{logs/ryu\_*.log}), séries temporais de vazão (\texttt{logs/bwm\_*.csv}), a tabela consolidada de FCT (\texttt{logs/\allowbreak{}fct\_results.csv}) e os 9 gráficos acadêmicos em \texttt{graficos/}.
+Nessa seção serão apresentados os resultados das 8 execuções exigidas na Parte~2, abrangendo a comprovação da execução e do recálculo de rotas nos logs (Seção~\ref{sec:logs}), o gráfico de barras de FCT e os 4 gráficos de linha do Experimento~1 (Seção~\ref{sec:exp1}) e os 4 gráficos de linha com análise de queda e recuperação do Experimento~2 (Seção~\ref{sec:exp2}).
 
 \subsection{Evidências de Execução nos Terminais (Mininet e Ryu)}
+\label{sec:logs}
 
-Em todos os 8 cenários executados, o teste prévio de alcance \texttt{net.pingAll()} obteve \textbf{0\% de perda de pacotes} (\texttt{72/72 received} na topologia Torus $3\times 3$ e \texttt{30/30 received} na topologia Spine-Leaf), confirmando que o controlador Ryu mapeou integralmente todos os switches, enlaces direcionais e hosts antes do início das rajadas \texttt{iperf}. As Listagens~\ref{lst:mn_torus} e~\ref{lst:mn_spine} reproduzem trechos autênticos dos logs de terminal do Mininet registrados no Experimento~2 para ambas as topologias.
+Em todas as 8 execuções, o \texttt{net.pingAll()} atingiu \SI{0}{\percent} de perda (\texttt{72/72 received} no Torus $3\times 3$ e \texttt{30/30 received} no Spine-Leaf). A Listagem~\ref{lst:logs-reconv} condensa as evidências diretamente ligadas aos requisitos da Parte~2 no Experimento~2: o disparo dos fluxos \texttt{iperf}, a queda programada do enlace no Mininet e a imediata troca de rota registrada pelo controlador Ryu após \texttt{EventOFPPortStatus} e \texttt{OFPFC\_DELETE} (desvio de \texttt{s4 -> s5} para \texttt{s4 -> s6 -> s5} no Torus e migração de \texttt{s1} para \texttt{s2} no Spine-Leaf).
 
-\begin{lstlisting}[label={lst:mn_torus}, caption={Saída do terminal do Mininet para Torus $3\times 3$ com ECMP no Experimento~2 (\texttt{logs/mininet\_torus\_ecmp\_exp2.log}).}]
-*** Creating network
-*** Adding hosts:
-h1 h2 h3 h4 h5 h6 h7 h8 h9
-*** Adding switches:
-s1 s2 s3 s4 s5 s6 s7 s8 s9
-*** Adding links:
-(10.00Mbit) (10.00Mbit) (h1, s1) ... (10.00Mbit) (10.00Mbit) (s4, s5) ...
-*** Executando net.pingAll()...
+\begin{lstlisting}[style=CStyle, language={}, caption={Evidências condensadas de execução no Mininet e recálculo de rotas no Ryu no Experimento~2 (\texttt{logs/mininet\_*\_exp2.log} e \texttt{logs/ryu\_*\_exp2.log}).}, label={lst:logs-reconv}]
+--- Mininet (Torus 3x3 + ECMP, Exp 2) ---
 *** Results: 0% dropped (72/72 received)
 *** 72 fluxos Iperf iniciados (bloco=5M, link=10Mbps).
 *** [EXP 2] Aguardando 12s para derrubar s4 <-> s5...
 *** [EXP 2] Derrubando enlace s4 <-> s5!
 *** [FCT] Total: 37.49s (salvo em logs/fct_results.csv)
-*** Stopping 1 controllers / 27 links / 9 switches / 9 hosts
-*** Done
-\end{lstlisting}
 
-\begin{lstlisting}[label={lst:mn_spine}, caption={Saída do terminal do Mininet para Spine-Leaf com ECMP no Experimento~2 (\texttt{logs/mininet\_spineleaf\_ecmp\_exp2.log}).}]
-*** Creating network
-*** Adding hosts:
-h3 h4 h5 h6 h7 h8
-*** Adding switches:
-s1 s2 s3 s4 s5 s6 s7 s8
-*** Adding links:
-(10.00Mbit) (10.00Mbit) (h3, s3) ... (10.00Mbit) (10.00Mbit) (s3, s1) (s3, s2) ...
-*** Executando net.pingAll()...
-*** Results: 0% dropped (30/30 received)
-*** 30 fluxos Iperf iniciados (bloco=5M, link=10Mbps).
-*** [EXP 2] Aguardando 12s para derrubar s3 <-> s1...
-*** [EXP 2] Derrubando enlace s3 <-> s1!
-*** [FCT] Total: 25.21s (salvo em logs/fct_results.csv)
-*** Stopping 1 controllers / 18 links / 8 switches / 6 hosts
-*** Done
-\end{lstlisting}
-
-Do lado do plano de controle, os logs do Ryu comprovam tanto a descoberta completa da topologia (\texttt{9 switches | 36 enlaces | 9 hosts} no Torus $3\times 3$ e \texttt{8 switches | 24 enlaces | 6 hosts} no Spine-Leaf) quanto o redirecionamento imediato após a queda de enlace no Experimento~2. Conforme documentado na Listagem~\ref{lst:ryu_reconv}, antes da falha os fluxos entre \texttt{10.0.0.4} e \texttt{10.0.0.5} no Torus utilizavam o enlace direto \texttt{s4 -> s5} (1 salto), passando automaticamente após a queda a utilizar o desvio pelo anel horizontal \texttt{s4 -> s6 -> s5} (2 saltos). De modo análogo, no Spine-Leaf com ECMP, os fluxos \texttt{10.0.0.3 <-> 10.0.0.5} e \texttt{10.0.0.3 <-> 10.0.0.7}, que originalmente atravessavam o Spine \texttt{s1}, foram imediatamente remapeados para o Spine \texttt{s2} após a queda de \texttt{s3 <-> s1}.
-
-\begin{lstlisting}[label={lst:ryu_reconv}, caption={Trechos condensados e comentados dos logs do controlador Ryu evidenciando descoberta e recálculo de rotas (Experimento~2).}]
---- Trecho de logs/ryu_torus_ecmp_exp2.log ---
-Controlador iniciado | Algoritmo: ECMP
-=== TOPOLOGIA (ECMP) | Switches: [1..9] | Enlaces: 36 | Hosts: 9 ===
-  Enlace: s4:2 -> s5:2 | s4:3 -> s6:3 | s5:3 -> s6:2 ...
-  Host 10.0.0.4 (00:00:00:00:00:04) -> s4:1
-  Host 10.0.0.5 (00:00:00:00:00:05) -> s5:1
+--- Controlador Ryu (recálculo após EventOFPPortStatus + OFPFC_DELETE) ---
+# Torus 3x3 (queda de s4 <-> s5):
 [ECMP] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s5        # Pre-falha (1 salto)
-[ECMP] 10.0.0.5 -> 10.0.0.4 | Rota: s5 -> s4        # Pre-falha (1 salto)
-... (Apos queda de s4 <-> s5 e limpeza via OFPFC_DELETE) ...
-[ECMP] 10.0.0.5 -> 10.0.0.4 | Rota: s5 -> s6 -> s4  # Pos-falha (via s6)
-[ECMP] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5  # Pos-falha (via s6)
+[ECMP] 10.0.0.4 -> 10.0.0.5 | Rota: s4 -> s6 -> s5  # Pos-falha (anel via s6)
 
---- Trecho de logs/ryu_spineleaf_ecmp_exp2.log ---
-=== TOPOLOGIA (ECMP) | Switches: [1..8] | Enlaces: 24 | Hosts: 6 ===
+# Spine-Leaf (queda de s3 <-> s1):
 [ECMP] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s1 -> s5  # Pre-falha (via s1)
-[ECMP] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s1 -> s7  # Pre-falha (via s1)
-... (Apos queda de s3 <-> s1 e limpeza via OFPFC_DELETE) ...
 [ECMP] 10.0.0.3 -> 10.0.0.5 | Rota: s3 -> s2 -> s5  # Pos-falha (via s2)
-[ECMP] 10.0.0.3 -> 10.0.0.7 | Rota: s3 -> s2 -> s7  # Pos-falha (via s2)
 \end{lstlisting}
 
 \subsection{Experimento 1 --- Análise de FCT e Distribuição de Carga}
+\label{sec:exp1}
 
-A Tabela~\ref{tab:fct_resumo} consolida os tempos totais de conclusão de fluxo (FCT) medidos na bateria completa de 8 cenários (correspondentes aos registros de \texttt{logs/mininet\_*.log} e às oito execuções em \texttt{logs/\allowbreak{}fct\_results.csv}), bem como a variação percentual causada pela falha de enlace no Experimento~2.
+Os tempos totais de conclusão de fluxo (FCT) medidos nas 8 execuções foram dispostos na Tabela~\ref{tab:fct-resumo}. Em atendimento direto aos entregáveis gráficos do Experimento~1, essa subseção apresenta o \textbf{gráfico de barras comparativo de FCT} das 4 combinações (Figura~\ref{fig:exp1-fct-barras}) e os \textbf{4 gráficos de linha ``Vazão vs.\ Tempo''} com todos os switches plotados simultaneamente (Figuras~\ref{fig:torus-ospf-exp1} a~\ref{fig:spineleaf-ecmp-exp1}).
 
 \begin{table}[htbp]
     \centering
+    \caption{Síntese quantitativa do \textit{Flow Completion Time} (FCT) nos Experimentos~1 e~2.}
+    \label{tab:fct-resumo}
     \small
     \begin{tabular}{lcccc}
         \toprule
-        \textbf{Cenário (Topologia / Rota)} & \textbf{Fluxos} & \textbf{FCT Exp 1 (s)} & \textbf{FCT Exp 2 (s)} & \textbf{Variação ($\Delta$)} \\
+        \textbf{Cenário (Topologia / Rota)} & \textbf{Fluxos} & \textbf{FCT Exp 1 (\si{\second})} & \textbf{FCT Exp 2 (\si{\second})} & \textbf{Variação ($\Delta$)} \\
         \midrule
         Torus $3\times 3$ --- OSPF & 72 & 37,31 & 38,01 & $+0,70$\,s ($+1,88\%$) \\
         Torus $3\times 3$ --- ECMP & 72 & 36,96 & 37,49 & $+0,53$\,s ($+1,43\%$) \\
@@ -412,181 +380,167 @@ A Tabela~\ref{tab:fct_resumo} consolida os tempos totais de conclusão de fluxo 
         Spine-Leaf --- ECMP        & 30 & 23,46 & 25,21 & $+1,75$\,s ($+7,46\%$) \\
         \bottomrule
     \end{tabular}
-    \caption{Síntese quantitativa do \textit{Flow Completion Time} (FCT) nos Experimentos~1 e~2.}
-    \label{tab:fct_resumo}
 \end{table}
 
 \subsubsection{Comparação de FCT entre Cenários (Experimento 1)}
 
-A Figura~\ref{fig:exp1_fct_barras} contrasta o FCT obtido pelas quatro combinações de topologia e algoritmo no Experimento~1 (operação normal, sem injeção de falhas).
+Na Figura~\ref{fig:exp1-fct-barras} podemos observar o gráfico de barras contrastando o FCT final (eixo~Y) das quatro combinações de topologia e roteamento (eixo~X) no Experimento~1.
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.82\textwidth]{graficos/exp1_fct_comparacao.png}
-    \caption{Comparação do Tempo Total de Conclusão de Fluxos (FCT) nas 4 combinações do Experimento~1 (\texttt{graficos/exp1\_fct\_comparacao.png}).}
-    \label{fig:exp1_fct_barras}
+    \caption{Experimento 1 --- Gráfico de barras comparando o FCT final das quatro combinações de topologia e roteamento.}
+    \label{fig:exp1-fct-barras}
 \end{figure}
 
-A análise quantitativa da Figura~\ref{fig:exp1_fct_barras} evidencia dois resultados principais:
+Durante o Experimento~1, como pode ser observado na Tabela~\ref{tab:fct-resumo} e na Figura~\ref{fig:exp1-fct-barras}, o tempo de conclusão na topologia Torus $3\times 3$ foi consideravelmente maior do que no Spine-Leaf (\SI{37,31}{\second} e \SI{36,96}{\second} contra \SI{23,91}{\second} e \SI{23,46}{\second}). Isso se deve ao volume de dados que cada host precisa transmitir pelo seu enlace de acesso de \SI{10}{\Mbps}, definido pelo piso teórico da Equação~\eqref{eq:piso-fct}:
 
-\begin{enumerate}
-    \item \textbf{Diferença entre Torus $3\times 3$ e Spine-Leaf:} no Torus $3\times 3$, cada um dos 9 hosts envia 8 fluxos de 5~MB ($40\text{ MB} = 320\text{ Mbit}$ de carga útil) através de seu enlace de acesso de 10~Mbps, impondo um limite teórico inferior de $\frac{320}{10} = \textbf{32,0\,s}$ (sem contar cabeçalhos Ethernet/IP/TCP, controle de congestionamento e \textit{slow start}). Os tempos empíricos de \textbf{37,31\,s} (OSPF) e \textbf{36,96\,s} (ECMP) representam uma eficiência de utilização de enlace da ordem de \textbf{85,8\% a 86,6\%}. Já no Spine-Leaf, cada um dos 6 hosts transmite 5 fluxos de 5~MB ($25\text{ MB} = 200\text{ Mbit}$), cujo limite teórico inferior no enlace de acesso é $\frac{200}{10} = \textbf{20,0\,s}$; os valores medidos de \textbf{23,91\,s} (OSPF) e \textbf{23,46\,s} (ECMP) equivalem a \textbf{83,6\% a 85,3\%} da capacidade nominal.
-    \item \textbf{Vantagem consistente do ECMP sobre o OSPF:} em ambas as topologias o ECMP alcançou menor FCT que o OSPF (\textbf{36,96\,s vs.\ 37,31\,s} no Torus; \textbf{23,46\,s vs.\ 23,91\,s} no Spine-Leaf), correspondendo a ganhos de \textbf{0,94\%} e \textbf{1,88\%}, respectivamente. Embora modestos no tempo absoluto --- justamente porque o gargalo primário reside nos enlaces de borda de 10~Mbps de cada host ---, os gráficos de vazão por switch revelam uma diferença estrutural dramática na distribuição de carga interna da rede.
-\end{enumerate}
+\begin{equation}
+    \text{FCT}_{\min} = \frac{(N_{\text{hosts}} - 1) \times \SI{5}{\MB} \times 8}{\SI{10}{\Mbps}}
+    \label{eq:piso-fct}
+\end{equation}
 
-\subsubsection{Distribuição de Vazão por Switch no Torus $3\times 3$ (Experimento 1)}
+No Torus $3\times 3$ ($N_{\text{hosts}} = 9$), cada host envia 8 fluxos de \SI{5}{\MB} (\SI{320}{\Mbit}), impondo piso teórico de \SI{32,0}{\second}; dessa forma, os tempos medidos representam eficiência entre \SI{85,8}{\percent} e \SI{86,6}{\percent}, descontando cabeçalhos Ethernet/IP/TCP e \textit{slow start} (partida lenta). Já no Spine-Leaf ($N_{\text{hosts}} = 6$), cada host envia 5 fluxos (\SI{200}{\Mbit}), impondo piso de \SI{20,0}{\second}, equivalente a \SI{83,6}{\percent}--\SI{85,3}{\percent} de aproveitamento. Em ambas as topologias, o ECMP alcançou FCT menor que o OSPF (\SI{0,94}{\percent} no Torus e \SI{1,88}{\percent} no Spine-Leaf).
 
-As Figuras~\ref{fig:torus_ospf_exp1} e~\ref{fig:torus_ecmp_exp1} exibem a evolução temporal da vazão de saída agregada de todos os 9 switches da malha Torus $3\times 3$ sob OSPF e ECMP, respectivamente.
+\subsubsection{Distribuição de Vazão por Switch no Torus \texorpdfstring{$3\times 3$}{3x3} (Experimento 1)}
+
+Nas Figuras~\ref{fig:torus-ospf-exp1} e~\ref{fig:torus-ecmp-exp1}, pode ser observado o comportamento temporal da vazão de todos os 9 switches da malha Torus $3\times 3$ sob OSPF e ECMP, respectivamente.
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.90\textwidth]{graficos/vazao_torus_ospf_exp1.png}
-    \caption{Vazão vs.\ Tempo por switch na topologia Torus $3\times 3$ com roteamento OSPF no Experimento~1 (\texttt{graficos/vazao\_torus\_ospf\_exp1.png}).}
-    \label{fig:torus_ospf_exp1}
+    \caption{Vazão vs.\ Tempo por switch na topologia Torus $3\times 3$ com roteamento OSPF no Experimento~1.}
+    \label{fig:torus-ospf-exp1}
 \end{figure}
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.90\textwidth]{graficos/vazao_torus_ecmp_exp1.png}
-    \caption{Vazão vs.\ Tempo por switch na topologia Torus $3\times 3$ com roteamento ECMP no Experimento~1 (\texttt{graficos/vazao\_torus\_ecmp\_exp1.png}).}
-    \label{fig:torus_ecmp_exp1}
+    \caption{Vazão vs.\ Tempo por switch na topologia Torus $3\times 3$ com roteamento ECMP no Experimento~1.}
+    \label{fig:torus-ecmp-exp1}
 \end{figure}
 
-O contraste entre a Figura~\ref{fig:torus_ospf_exp1} e a Figura~\ref{fig:torus_ecmp_exp1} demonstra de forma inequívoca o efeito do balanceamento de carga multicaminho em uma malha simétrica:
-
-\begin{itemize}
-    \item \textbf{Assimetria severa sob OSPF (Figura~\ref{fig:torus_ospf_exp1}):} no regime estacionário ($t \in [16\,\text{s}, 33\,\text{s}]$), os switches se estratificam em três patamares distintos. A primeira linha da grade (\texttt{s1}, \texttt{s2}, \texttt{s3}) concentra a maior parte dos caminhos de trânsito escolhidos por \texttt{nx.shortest\_path()}, operando entre \textbf{30,99 e 31,11~Mbps} (com picos de \textbf{34,6~Mbps} em \texttt{s1}); a segunda linha (\texttt{s4}, \texttt{s5}, \texttt{s6}) estabiliza entre \textbf{23,40 e 24,91~Mbps}; e a terceira linha (\texttt{s7}, \texttt{s8}, \texttt{s9}) permanece próxima de \textbf{19,58~Mbps} (essencialmente apenas o tráfego local de entrada/saída de seus próprios hosts, 10~Mbps de saída para o host + 10~Mbps para o núcleo, quase sem atuar como nó de trânsito). O desvio padrão entre as médias dos 9 switches é de $\sigma = \textbf{4,71\,Mbps}$, com amplitude de \textbf{11,53~Mbps}.
-    \item \textbf{Uniformidade quase ideal sob ECMP (Figura~\ref{fig:torus_ecmp_exp1}):} ao distribuir os fluxos entre os múltiplos caminhos mínimos empatados via \texttt{get\_route\_ecmp()}, todos os 9 switches convergem para uma faixa estreita entre \textbf{23,57 e 25,46~Mbps} no regime estacionário (média global de \textbf{24,55~Mbps}). O desvio padrão cai para apenas $\sigma = \textbf{0,73\,Mbps}$ --- uma \textbf{redução de 84,5\% na dispersão de carga} em comparação ao OSPF --- e a amplitude reduz-se para \textbf{1,89~Mbps}, eliminando pontos quentes (\textit{hotspots}) no núcleo da malha.
-\end{itemize}
+Sob OSPF (Figura~\ref{fig:torus-ospf-exp1}), observou-se no regime estacionário ($t \in [\SI{16}{\second}, \SI{33}{\second}]$) uma estratificação nítida em três patamares: a primeira linha (\texttt{s1}, \texttt{s2}, \texttt{s3}) concentrou o tráfego de trânsito entre \SI{30,99}{\Mbps} e \SI{31,11}{\Mbps} (pico de \SI{34,6}{\Mbps} em \texttt{s1}), a linha central (\texttt{s4}, \texttt{s5}, \texttt{s6}) operou entre \SI{23,40}{\Mbps} e \SI{24,91}{\Mbps}, e a terceira linha (\texttt{s7}, \texttt{s8}, \texttt{s9}) ficou próxima de \SI{19,58}{\Mbps} (desvio padrão $\sigma = \SI{4,71}{\Mbps}$; amplitude \SI{11,53}{\Mbps}). Já sob ECMP (Figura~\ref{fig:torus-ecmp-exp1}), todos os 9 switches convergiram para uma faixa homogênea entre \SI{23,57}{\Mbps} e \SI{25,46}{\Mbps}, reduzindo drasticamente o desvio padrão para $\sigma = \SI{0,73}{\Mbps}$ (queda de \SI{84,5}{\percent} na dispersão) e eliminando \textit{hotspots} (pontos quentes) no núcleo.
 
 \subsubsection{Distribuição de Vazão por Switch no Spine-Leaf (Experimento 1)}
 
-As Figuras~\ref{fig:spineleaf_ospf_exp1} e~\ref{fig:spineleaf_ecmp_exp1} apresentam o comportamento da vazão nos 2 switches Spine (\texttt{s1}, \texttt{s2}) e nos 6 switches Leaf (\texttt{s3} a \texttt{s8}) durante o Experimento~1.
+As Figuras~\ref{fig:spineleaf-ospf-exp1} e~\ref{fig:spineleaf-ecmp-exp1} mostram a evolução da vazão nos 2 switches \textit{Spine} (\texttt{s1}, \texttt{s2}) e nos 6 switches \textit{Leaf} (\texttt{s3} a \texttt{s8}) durante o Experimento~1.
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.90\textwidth]{graficos/vazao_spineleaf_ospf_exp1.png}
-    \caption{Vazão vs.\ Tempo por switch na topologia Spine-Leaf com roteamento OSPF no Experimento~1 (\texttt{graficos/vazao\_spineleaf\_ospf\_exp1.png}).}
-    \label{fig:spineleaf_ospf_exp1}
+    \caption{Vazão vs.\ Tempo por switch na topologia Spine-Leaf com roteamento OSPF no Experimento~1.}
+    \label{fig:spineleaf-ospf-exp1}
 \end{figure}
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.90\textwidth]{graficos/vazao_spineleaf_ecmp_exp1.png}
-    \caption{Vazão vs.\ Tempo por switch na topologia Spine-Leaf com roteamento ECMP no Experimento~1 (\texttt{graficos/vazao\_spineleaf\_ecmp\_exp1.png}).}
-    \label{fig:spineleaf_ecmp_exp1}
+    \caption{Vazão vs.\ Tempo por switch na topologia Spine-Leaf com roteamento ECMP no Experimento~1.}
+    \label{fig:spineleaf-ecmp-exp1}
 \end{figure}
 
-O cenário Spine-Leaf expõe de forma didática a principal limitação do roteamento de caminho único (OSPF) em arquiteturas de datacenter:
-
-\begin{itemize}
-    \item \textbf{Subutilização total do segundo Spine no OSPF (Figura~\ref{fig:spineleaf_ospf_exp1}):} como todos os pares de Leafs têm dois caminhos de comprimento idêntico (via \texttt{s1} ou via \texttt{s2}), a busca em largura de \texttt{nx.shortest\_path()} selecionou \texttt{s1} para \textbf{100\% dos 30 pares de fluxos} (confirmado em \texttt{logs/ryu\_spineleaf\_ospf\_exp1.log}). Consequentemente, \texttt{s1} absorve sozinho cerca de \textbf{58,7~Mbps} em regime estacionário (pico de \textbf{58,90~Mbps}, próximo ao teto físico de $6 \times 10 = 60\text{ Mbps}$ de suas seis interfaces), enquanto o Spine \texttt{s2} permanece rigorosamente em \textbf{0,00~Mbps} durante todo o experimento --- desperdiçando 50\% da capacidade instalada do núcleo. Todos os seis Leafs (\texttt{s3}--\texttt{s8}) operam saturados em \textbf{19,57~Mbps} ($\approx 10\text{ Mbps}$ no sentido host + 10~Mbps no sentido Spine).
-    \item \textbf{Balanceamento efetivo entre Spines no ECMP (Figura~\ref{fig:spineleaf_ecmp_exp1}):} o ECMP divide o tráfego de núcleo entre ambos os Spines, mantendo \texttt{s1} em torno de \textbf{24,2~Mbps} (média ativa \textbf{23,14~Mbps}) e \texttt{s2} em torno de \textbf{34,8~Mbps} (pico de \textbf{43,75~Mbps} ao final, quando os fluxos de \texttt{s1} encerram antes). A razão exata dessa proporção (\textbf{12 fluxos em \texttt{s1} vs.\ 18 fluxos em \texttt{s2}}, ou 40\%/60\%, verificada nos logs do Ryu) decorre matematicamente da função de hash adotada: para os DPIDs inteiros dos Leafs $\{3, 4, 5, 6, 7, 8\}$ (três ímpares e três pares), \texttt{hash(switch\_in + switch\_out) \% 2} produz resto~0 (selecionando \texttt{s1}) apenas para pares de mesma paridade ($3 \times 2 + 3 \times 2 = 12$ pares) e resto~1 (selecionando \texttt{s2}) para pares de paridades opostas ($3 \times 3 + 3 \times 3 = 18$ pares). Apesar desse ligeiro viés de paridade inerente à soma simples, o ECMP reduz o pico de carga no Spine mais carregado em quase \textbf{40\%} em relação ao OSPF e garante aproveitamento simultâneo dos dois planos de comutação.
-\end{itemize}
+No Spine-Leaf sob OSPF (Figura~\ref{fig:spineleaf-ospf-exp1}), \texttt{nx.shortest\_path()} encaminhou \SI{100}{\percent} dos 30 fluxos através de \texttt{s1} ($\approx \SI{58,7}{\Mbps}$, próximo ao teto de \SI{60}{\Mbps}), deixando \texttt{s2} em \SI{0,00}{\Mbps} durante todo o teste e desperdiçando metade do núcleo; os seis \textit{Leafs} estabilizaram em \SI{19,57}{\Mbps}. Já sob ECMP (Figura~\ref{fig:spineleaf-ecmp-exp1}), ambos os \textit{Spines} operaram simultaneamente (\texttt{s1} em $\approx \SI{24,2}{\Mbps}$ e \texttt{s2} em $\approx \SI{34,8}{\Mbps}$), reduzindo o pico de carga no \textit{Spine} mais exigido em quase \SI{40}{\percent}. Essa divisão de 12 fluxos em \texttt{s1} (\SI{40}{\percent}) contra 18 em \texttt{s2} (\SI{60}{\percent}) decorre da paridade das somas em \texttt{hash(switch\_in + switch\_out) \% 2} sobre os DPIDs dos seis \textit{Leafs} $\{3..8\}$.
 
 \subsection{Experimento 2 --- Reação a Falhas de Enlace e Convergência}
+\label{sec:exp2}
 
-No Experimento~2, um enlace crítico de núcleo é derrubado programaticamente após \textbf{12\,s} do início dos fluxos \texttt{iperf} (o que equivale a aproximadamente $t \in [12,8\,\text{s}; 13,2\,\text{s}]$ na linha do tempo do \texttt{bwm-ng}, que inicia cerca de 1\,s antes do disparo do \texttt{iperf}). A Tabela~\ref{tab:exp2_convergencia} resume o comportamento transitório e o tempo de convergência medidos nas séries temporais de todos os quatro cenários de falha.
+No Experimento~2, o enlace de núcleo foi derrubado \SI{12}{\second} após o início dos fluxos \texttt{iperf} ($t \in [\SI{12,8}{\second}, \SI{13,2}{\second}]$ no \texttt{bwm-ng}). Em atendimento aos requisitos do Experimento~2, a Tabela~\ref{tab:exp2-convergencia} resume os valores de queda e o tempo de recuperação medidos nos 4 gráficos de linha ``Vazão vs.\ Tempo'' apresentados nas Figuras~\ref{fig:torus-ospf-exp2} a~\ref{fig:spineleaf-ecmp-exp2}.
 
 \begin{table}[htbp]
     \centering
-    \small
+    \caption{Métricas de queda de vazão agregada e tempo de convergência no Experimento~2. *Na coluna \textit{Recup.}, valores $A / B$ indicam a vazão imediata pós-vale ($t = \SI{14,0}{\second}$) e o patamar estabilizado subsequente ($t = \SI{14,5}{\second}$).}
+    \label{tab:exp2-convergencia}
+    \footnotesize
     \begin{tabular}{lccccc}
         \toprule
-        \textbf{Cenário (Exp 2)} & \textbf{Enlace} & $t_{\text{falha}}$ & \textbf{Pré $\to$ Vale (Mbps)} & \textbf{Recup. (Mbps)*} & \textbf{Conv.} \\
+        \textbf{Cenário (Exp 2)} & \textbf{Enlace} & \textbf{$t_{\text{falha}}$ (\si{\second})} & \textbf{Pré $\to$ Vale (\si{\Mbps})} & \textbf{Recup. (\si{\Mbps})*} & \textbf{Conv. (\si{\second})} \\
         \midrule
-        Torus --- OSPF      & \texttt{s4 <-> s5} & 13,0\,s & $216,2 \to 129,8$ (-40,0\%) & 212,6 / 228,9 & $\approx 1,0$\,s \\
-        Torus --- ECMP      & \texttt{s4 <-> s5} & 12,8\,s & $220,1 \to 148,8$ (-32,4\%) & 230,5         & $\approx 1,2$\,s \\
-        Spine-Leaf --- OSPF & \texttt{s3 <-> s1} & 13,2\,s & $175,6 \to 131,9$ (-24,9\%) & 175,9         & $\approx 0,8$\,s \\
-        Spine-Leaf --- ECMP & \texttt{s3 <-> s1} & 12,8\,s & $175,1 \to 129,0$ (-26,3\%) & 173,0 / 179,0 & $\approx 1,2$\,s \\
+        Torus --- OSPF      & \texttt{s4 <-> s5} & 13,0 & $216,2 \to 129,8$ (-40,0\%) & 212,6 / 228,9 & $\approx 1,0$ \\
+        Torus --- ECMP      & \texttt{s4 <-> s5} & 12,8 & $220,1 \to 148,8$ (-32,4\%) & 230,5         & $\approx 1,2$ \\
+        Spine-Leaf --- OSPF & \texttt{s3 <-> s1} & 13,2 & $175,6 \to 131,9$ (-24,9\%) & 175,9         & $\approx 0,8$ \\
+        Spine-Leaf --- ECMP & \texttt{s3 <-> s1} & 12,8 & $175,1 \to 129,0$ (-26,3\%) & 173,0 / 179,0 & $\approx 1,2$ \\
         \bottomrule
     \end{tabular}
-    \caption{Métricas de queda de vazão agregada e tempo de convergência no Experimento~2. *Na coluna \textit{Recup.}, valores no formato $A / B$ indicam a vazão imediata após o vale ($t = 14,0$\,s) seguida do patamar estabilizado subsequente ($t = 14,5$\,s).}
-    \label{tab:exp2_convergencia}
 \end{table}
 
-\subsubsection{Tolerância a Falhas no Torus $3\times 3$ (\texttt{s4 <-> s5})}
+\subsubsection{Tolerância a Falhas no Torus \texorpdfstring{$3\times 3$}{3x3} (\texttt{s4 <-> s5})}
 
-As Figuras~\ref{fig:torus_ospf_exp2} e~\ref{fig:torus_ecmp_exp2} apresentam a resposta da malha Torus $3\times 3$ à queda do enlace central \texttt{s4 <-> s5}, destacada pela linha vertical tracejada vermelha.
+As Figuras~\ref{fig:torus-ospf-exp2} e~\ref{fig:torus-ecmp-exp2} evidenciam o momento exato da queda de \texttt{s4 <-> s5} (linha vertical vermelha tracejada) e a subsequente curva de convergência na malha Torus $3\times 3$.
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.90\textwidth]{graficos/vazao_torus_ospf_exp2.png}
-    \caption{Vazão vs.\ Tempo por switch no Torus $3\times 3$ com OSPF no Experimento~2, destacando a falha \texttt{s4 <-> s5} em $t = 13,0$\,s (\texttt{graficos/vazao\_torus\_ospf\_exp2.png}).}
-    \label{fig:torus_ospf_exp2}
+    \caption{Vazão vs.\ Tempo por switch no Torus $3\times 3$ com OSPF no Experimento~2 (falha \texttt{s4 <-> s5} em $t = \SI{13,0}{\second}$).}
+    \label{fig:torus-ospf-exp2}
 \end{figure}
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.90\textwidth]{graficos/vazao_torus_ecmp_exp2.png}
-    \caption{Vazão vs.\ Tempo por switch no Torus $3\times 3$ com ECMP no Experimento~2, destacando a falha \texttt{s4 <-> s5} em $t = 12,8$\,s (\texttt{graficos/vazao\_torus\_ecmp\_exp2.png}).}
-    \label{fig:torus_ecmp_exp2}
+    \caption{Vazão vs.\ Tempo por switch no Torus $3\times 3$ com ECMP no Experimento~2 (falha \texttt{s4 <-> s5} em $t = \SI{12,8}{\second}$).}
+    \label{fig:torus-ecmp-exp2}
 \end{figure}
 
-Em ambos os gráficos observa-se claramente a assinatura da tolerância a falhas do controlador:
-
-\begin{itemize}
-    \item \textbf{Vale transitório imediato em $t = 13,5$\,s:} logo após a desconexão de \texttt{s4 <-> s5}, o evento \texttt{EventOFPPortStatus} aciona a remoção das arestas em \texttt{self.net} e o envio de \texttt{OFPFC\_DELETE} para todos os 9 switches. Durante a fração de segundo necessária para que os pacotes em trânsito caiam na regra \textit{Table-Miss}, subam ao controlador via \texttt{PacketIn} e tenham novas rotas instaladas, a vazão agregada sofre uma queda breve e sincronizada em todos os switches (de \textbf{216,2 para 129,8~Mbps} no OSPF e de \textbf{220,1 para 148,8~Mbps} no ECMP).
-    \item \textbf{Reconvergência rápida ($\approx 1,0\text{ a }1,2$\,s) e redistribuição pós-falha:} já em $t = 14,0$\,s a vazão agregada retorna integralmente ao patamar pré-falha (\textbf{212,6~Mbps} no OSPF e \textbf{230,5~Mbps} no ECMP). Nos dois algoritmos, os switches \texttt{s4} e \texttt{s5} passam a operar com vazão reduzida (pois perderam uma de suas quatro interfaces de núcleo), enquanto os vizinhos de contorno --- especialmente \texttt{s6}, \texttt{s7} e \texttt{s8} --- absorvem os fluxos redirecionados pelo anel (\texttt{s4 -> s6 -> s5} e caminhos verticais via \texttt{s1}/\texttt{s2}/\texttt{s7}/\texttt{s8}). O impacto final no FCT é mínimo: apenas \textbf{$+0,70$\,s} no OSPF (\textbf{38,01\,s}) e \textbf{$+0,53$\,s} no ECMP (\textbf{37,49\,s}).
-\end{itemize}
+Como pode ser observado nas Figuras~\ref{fig:torus-ospf-exp2} e~\ref{fig:torus-ecmp-exp2}, logo após o corte do enlace ocorre um vale breve em $t = \SI{13,5}{\second}$ (queda de \SI{-40,0}{\percent} no OSPF e \SI{-32,4}{\percent} no ECMP) enquanto o controlador processa \texttt{EventOFPPortStatus}, remove fluxos com \texttt{OFPFC\_DELETE} e reinstala as novas rotas. Em apenas \SI{1,0}{\second} a \SI{1,2}{\second} ($t = \SI{14,0}{\second}$), a vazão agregada retorna integralmente ao patamar pré-falha, redistribuindo o tráfego de \texttt{s4} e \texttt{s5} pelos vizinhos \texttt{s6}, \texttt{s7} e \texttt{s8}, com impacto mínimo no FCT ($+0,70$\,s no OSPF e $+0,53$\,s no ECMP).
 
 \subsubsection{Tolerância a Falhas no Spine-Leaf (\texttt{s3 <-> s1})}
 
-As Figuras~\ref{fig:spineleaf_ospf_exp2} e~\ref{fig:spineleaf_ecmp_exp2} ilustram a resposta da topologia Spine-Leaf à queda do enlace \texttt{s3 <-> s1}, isolando o switch Leaf \texttt{s3} do primeiro Spine.
+As Figuras~\ref{fig:spineleaf-ospf-exp2} e~\ref{fig:spineleaf-ecmp-exp2} evidenciam a queda do enlace \texttt{s3 <-> s1} e a recuperação da vazão na topologia Spine-Leaf.
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.90\textwidth]{graficos/vazao_spineleaf_ospf_exp2.png}
-    \caption{Vazão vs.\ Tempo por switch no Spine-Leaf com OSPF no Experimento~2, destacando a falha \texttt{s3 <-> s1} em $t = 13,2$\,s (\texttt{graficos/vazao\_spineleaf\_ospf\_exp2.png}).}
-    \label{fig:spineleaf_ospf_exp2}
+    \caption{Vazão vs.\ Tempo por switch no Spine-Leaf com OSPF no Experimento~2 (falha \texttt{s3 <-> s1} em $t = \SI{13,2}{\second}$).}
+    \label{fig:spineleaf-ospf-exp2}
 \end{figure}
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.90\textwidth]{graficos/vazao_spineleaf_ecmp_exp2.png}
-    \caption{Vazão vs.\ Tempo por switch no Spine-Leaf com ECMP no Experimento~2, destacando a falha \texttt{s3 <-> s1} em $t = 12,8$\,s (\texttt{graficos/vazao\_spineleaf\_ecmp\_exp2.png}).}
-    \label{fig:spineleaf_ecmp_exp2}
+    \caption{Vazão vs.\ Tempo por switch no Spine-Leaf com ECMP no Experimento~2 (falha \texttt{s3 <-> s1} em $t = \SI{12,8}{\second}$).}
+    \label{fig:spineleaf-ecmp-exp2}
 \end{figure}
 
-A inspeção conjunta dos gráficos e dos logs do Ryu revela detalhes particularmente ricos sobre a dinâmica dos dois algoritmos:
+No Spine-Leaf sob OSPF (Figura~\ref{fig:spineleaf-ospf-exp2}), antes da falha a ordem assíncrona de descoberta LLDP dividiu inicialmente 20 fluxos via \texttt{s1} ($\approx \SI{39,0}{\Mbps}$) e 10 via \texttt{s2} ($\approx \SI{19,5}{\Mbps}$). Com o corte em $t = \SI{13,2}{\second}$, a vazão agregada recuou \SI{24,9}{\percent} em $t = \SI{13,5}{\second}$ e convergiu em cerca de \SI{0,8}{\second}, migrando os 4 fluxos de \texttt{s3} para \texttt{s2} (estabilizando 16 fluxos em \texttt{s1} e 14 em \texttt{s2}) com acréscimo de apenas $+0,21$\,s no FCT (\SI{24,12}{\second}).
 
-\begin{itemize}
-    \item \textbf{Spine-Leaf sob OSPF (Figura~\ref{fig:spineleaf_ospf_exp2}):} antes da falha ($t < 13,2$\,s), nota-se um detalhe interessante: diferentemente do Experimento~1 (no qual \texttt{s1} absorveu 30/30 fluxos), nesta execução a ordem assíncrona de chegada dos quadros LLDP fez com que o \texttt{nx.shortest\_path()} distribuísse inicialmente 20 pares via \texttt{s1} ($\approx 39,0\text{ Mbps}$) e 10 pares via \texttt{s2} ($\approx 19,5\text{ Mbps}$) --- evidenciando que o OSPF sem critério de desempate explícito produz rotas sensíveis à ordem de inserção das arestas no grafo. No instante $t = 13,2$\,s, com a queda de \texttt{s3 <-> s1}, ocorre uma queda breve em $t = 13,5$\,s (\texttt{s1} cai para 22,2~Mbps e a vazão agregada recua 24,9\%) seguida de convergência em \textbf{menos de 1,0\,s} ($t = 14,0$\,s): os 4 fluxos de saída de \texttt{s3} que atravessavam \texttt{s1} (\texttt{s3 -> s4/s5/s6/s7}) são imediatamente migrados para \texttt{s2}, estabilizando o núcleo em \textbf{16 fluxos em \texttt{s1}} ($\approx 32,7\text{ Mbps}$) e \textbf{14 fluxos em \texttt{s2}} ($\approx 25,3\text{ Mbps}$), com acréscimo de apenas \textbf{$+0,21$\,s} no FCT (\textbf{24,12\,s}).
-    \item \textbf{Spine-Leaf sob ECMP (Figura~\ref{fig:spineleaf_ecmp_exp2}):} de forma 100\% determinística e idêntica ao Experimento~1, o ECMP inicia com exatamente \textbf{12 fluxos em \texttt{s1}} e \textbf{18 fluxos em \texttt{s2}} (antes da falha, \texttt{s1} opera em $\approx 27\text{ Mbps}$ e \texttt{s2} em $\approx 31\text{ Mbps}$). Com a queda de \texttt{s3 <-> s1} em $t = 12,8$\,s, ocorre o vale em $t = 13,5$\,s ($-26,3\%$ na vazão agregada) e recuperação em $t = 14,0\text{--}14,5$\,s ($\approx 1,2$\,s). Os 4 fluxos de \texttt{s3} que usavam \texttt{s1} (\texttt{s3 <-> s5} e \texttt{s3 <-> s7}) passam a possuir apenas um caminho mínimo disponível (via \texttt{s2}), alterando a partição para \textbf{8 fluxos em \texttt{s1}} ($\approx 17\text{--}19\text{ Mbps}$) e \textbf{22 fluxos em \texttt{s2}} ($\approx 39\text{--}43\text{ Mbps}$). Essa maior concentração pós-falha em \texttt{s2} (73,3\% dos fluxos ativos, somada à perda de paralelismo nas portas de \texttt{s3} e à recuperação da janela TCP dos fluxos migrados) explica o acréscimo de \textbf{$+1,75$\,s} no FCT (\textbf{25,21\,s}), ainda assim mantendo 100\% de entrega sem queda de conexões.
-\end{itemize}
+Já sob ECMP (Figura~\ref{fig:spineleaf-ecmp-exp2}), o algoritmo iniciou deterministicamente com 12 fluxos em \texttt{s1} ($\approx \SI{27}{\Mbps}$) e 18 em \texttt{s2} ($\approx \SI{31}{\Mbps}$). Após a queda em $t = \SI{12,8}{\second}$, ocorreu o vale em $t = \SI{13,5}{\second}$ (\SI{-26,3}{\percent}) seguido de recuperação em aproximadamente \SI{1,2}{\second}, reorganizando o núcleo em 8 fluxos em \texttt{s1} ($\approx \SI{17}{\Mbps}$--\SI{19}{\Mbps}) e 22 em \texttt{s2} ($\approx \SI{39}{\Mbps}$--\SI{43}{\Mbps}). Essa maior concentração pós-falha em \texttt{s2} (\SI{73,3}{\percent} dos fluxos) e o ajuste das janelas TCP explicam o acréscimo de $+1,75$\,s no FCT (\SI{25,21}{\second}), mantendo todas as transferências íntegras.
 
 % ================= 4. DISCUSSÃO ACADÊMICA =================
 \section{Discussão Acadêmica}
+\label{sec:discussao}
 
-A consolidação dos resultados dos 8 cenários permite extrair quatro conclusões analíticas fundamentais sobre redes SDN, engenharia de tráfego e resiliência:
+Em atendimento direto aos três eixos exigidos para a análise acadêmica da Parte~2, os dados dos 8 cenários permitem dissecar:
 
 \begin{enumerate}
-    \item \textbf{Gargalo de borda vs.\ utilização do núcleo:} em todas as execuções do Experimento~1, a vazão efetiva por host ficou limitada pela capacidade do enlace de acesso de 10~Mbps (\texttt{hX <-> sX}). Por essa razão, mesmo quando o OSPF no Spine-Leaf concentrou 58,7~Mbps inteiramente sobre o Spine \texttt{s1} e manteve \texttt{s2} em 0~Mbps, o FCT foi apenas 0,45\,s superior ao do ECMP --- pois a soma dos 6 enlaces de 10~Mbps de \texttt{s1} igualava exatamente a demanda agregada máxima dos 6 hosts (60~Mbps). Em cenários reais com sobressubscrição (\textit{oversubscription}) no núcleo ou múltiplos hosts por Leaf, a ausência de ECMP causaria saturação severa e degradação drástica do FCT.
-    \item \textbf{Determinismo e limitações da função de hash no ECMP:} enquanto o OSPF baseado em \texttt{nx.shortest\_path()} se mostrou sensível à ordem não determinística de descoberta de enlaces LLDP (gerando 30/0 no Spine-Leaf Exp~1 e 20/10 no Spine-Leaf Exp~2), o ECMP com \texttt{sorted(paths)} garantiu distribuição determinística e reproduzível (reduzindo o desvio padrão entre switches no Torus em \textbf{84,5\%}). Contudo, o uso de \texttt{hash(switch\_in + switch\_out)} apresenta duas limitações conhecidas na literatura de engenharia de tráfego: (a) viés de paridade em conjuntos pequenos de DPIDs (produzindo a divisão 12/18 no Spine-Leaf em vez de 15/15); e (b) granularidade por par de switches, e não por fluxo individual. Como trabalho futuro, o uso de hash sobre a 5-tupla completa (IP origem/destino, protocolo e portas TCP/UDP) eliminaria o viés de paridade e permitiria balancear múltiplos fluxos paralelos entre um mesmo par de switches.
-    \item \textbf{Eficiência da detecção de falhas via \texttt{EventOFPPortStatus}:} a estratégia orientada a eventos OpenFlow demonstrou convergência sub-segundo a $\approx 1,2$\,s em todos os cenários --- ordens de grandeza mais rápida do que mecanismos dependentes de \textit{timeout} LLDP ou protocolos distribuídos tradicionais com temporizadores conservadores. O impacto médio sobre o FCT total de transferências de dezenas de segundos ficou restrito à faixa de \textbf{0,9\% a 7,5\%}, sem interrupção de nenhum fluxo TCP.
-    \item \textbf{Trade-off do \texttt{OFPFC\_DELETE} global:} ao limpar as regras marcadas com \texttt{cookie=0x100} em todos os switches no momento da falha, o controlador garante consistência imediata e elimina qualquer risco de laços transitórios (\textit{routing loops}) entre tabelas desatualizadas. Em contrapartida, como evidenciado nos logs do Ryu (nos quais o volume de eventos de instalação de rotas salta de 36--90 no Experimento~1 para 767--2.240 no Experimento~2), todos os fluxos ativos --- inclusive aqueles cujo caminho não passava pelo enlace rompido --- precisam reconsultar o controlador via \texttt{PacketIn}, explicando a breve queda sincronizada observada em todos os switches em $t = 13,5$\,s. Em redes de grande porte, uma otimização natural seria a invalidação seletiva apenas dos fluxos cujo caminho armazenado contenha a aresta removida, preservando intactos os fluxos não afetados.
+    \item \textbf{Análise dos Gargalos:} como observado no Experimento~1, o FCT global entre OSPF e ECMP ficou próximo (diferença de \SI{0,35}{\second} no Torus e \SI{0,45}{\second} no Spine-Leaf) porque todos os enlaces foram limitados uniformemente a \SI{10}{\Mbps} sob tráfego simétrico. Dessa forma, o gargalo primário residiu no enlace de acesso de cada host (pisos físicos de \SI{32,0}{\second} no Torus e \SI{20,0}{\second} no Spine-Leaf). No Spine-Leaf, mesmo com \texttt{s1} concentrando \SI{58,7}{\Mbps} sob OSPF, a soma de suas seis portas (\SI{60}{\Mbps}) acompanhou a demanda máxima dos seis hosts; em redes com sobressubscrição no núcleo ou múltiplos hosts por \textit{Leaf}, essa concentração no OSPF causaria saturação severa e degradação acentuada do FCT.
+    \item \textbf{Comportamento do OSPF vs.\ ECMP:} o OSPF (\texttt{nx.shortest\_path}) revelou duas fragilidades claras: sobrecarga assimétrica (estratificação em três patamares no Torus com $\sigma = \SI{4,71}{\Mbps}$ e ociosidade de \SI{100}{\percent} do Spine \texttt{s2} no Exp~1) e sensibilidade à ordem de inserção das arestas LLDP (divisão 30/0 no Exp~1 vs.\ 20/10 no Exp~2 do Spine-Leaf). Já o ECMP (\texttt{nx.all\_shortest\_paths} + \texttt{get\_route\_ecmp}) garantiu determinismo, reduziu em \SI{84,5}{\percent} a dispersão de vazão entre switches no Torus ($\sigma = \SI{0,73}{\Mbps}$) e ativou ambos os \textit{Spines} no Spine-Leaf (reduzindo o pico de carga em quase \SI{40}{\percent}), sujeito apenas ao leve viés de paridade 40\%/60\% inerente à função de hash sobre a soma dos DPIDs.
+    \item \textbf{Eficiência do Controlador na Recuperação de Rotas:} a reação direta ao evento \texttt{EventOFPPortStatus} aliada à limpeza de fluxos via \texttt{OFPFC\_DELETE} (\texttt{cookie=0x100}) garantiu convergência entre \SI{0,8}{\second} e \SI{1,2}{\second} em todos os cenários do Experimento~2, tempo consideravelmente menor do que mecanismos baseados em \textit{timeout} LLDP. Por consequência, o impacto no FCT total manteve-se restrito a \SI{0,88}{\percent}--\SI{7,46}{\percent} sem perda de conexões TCP. Observou-se ainda o efeito da limpeza global de fluxos: embora elimine qualquer risco de \textit{routing loops} (laços de roteamento) transitórios, faz todos os switches reconsultarem o controlador via \texttt{PacketIn}, explicando o breve vale sincronizado em $t = \SI{13,5}{\second}$.
 \end{enumerate}
 
 % ================= 5. CONCLUSÃO =================
 \section{Conclusão}
+\label{sec:conclusao}
 
-O trabalho cumpriu integralmente todos os objetivos técnicos, metodológicos e experimentais propostos para a Parte~2. O controlador Ryu em OpenFlow~1.3 integrou com sucesso a descoberta dinâmica via LLDP e \textbf{NetworkX} ao cálculo de rotas OSPF e ECMP, à instalação proativa de fluxos e à recuperação automática de falhas via \texttt{EventOFPPortStatus} e \texttt{OFPFC\_DELETE}.
+Durante os experimentos da Parte~2, pudemos observar na prática o comportamento integrado de uma rede SDN com descoberta dinâmica em NetworkX, roteamento OSPF e ECMP, automação de estresse em Mininet e recuperação rápida a falhas em OpenFlow~1.3. Os 8 cenários foram concluídos com \SI{0}{\percent} de perda nos testes de alcance e geração consistente das métricas de FCT e vazão por switch.
 
-A automação completa no Mininet (\texttt{fctmain.py} e \texttt{run\_test\_\allowbreak{}battery.sh}) viabilizou a execução padronizada dos 8 cenários experimentais, produzindo dados consistentes e visualizações acadêmicas claras. Os resultados comprovaram quantitativamente que o ECMP proporciona distribuição de carga substancialmente mais equilibrada que o OSPF (reduzindo a dispersão de vazão entre switches em 84,5\% na malha Torus $3\times 3$ e ativando ambos os Spines no datacenter Spine-Leaf) e que o mecanismo reativo de tolerância a falhas do plano de controle assegura reconvergência em torno de \textbf{1 segundo} frente à queda de enlaces críticos em pleno estresse de rede.
+Foi possível observar que, embora o gargalo de acesso de \SI{10}{\Mbps} tenha aproximado os tempos globais de FCT no Experimento~1, o ECMP demonstrou superioridade estrutural na distribuição de carga (redução de \SI{84,5}{\percent} na dispersão do Torus $3\times 3$ e uso simultâneo dos dois \textit{Spines} no Spine-Leaf). Já no Experimento~2, pudemos comprovar que o tratamento de \texttt{EventOFPPortStatus} com \texttt{OFPFC\_DELETE} restabelece a vazão em aproximadamente \SI{1}{\second}, preservando todos os fluxos ativos.
 
-% ================= 6. REFERÊNCIAS NO REPOSITÓRIO =================
+Por fim, os resultados nos permitem compreender em quais situações cada abordagem de roteamento é mais adequada, evidenciando o papel do balanceamento multicaminho e da detecção orientada a eventos OpenFlow para garantir resiliência e eficiência em redes de datacenters e malhas redundantes.
+
+% ================= 6. REFERÊNCIAS DE ARQUIVOS NO REPOSITÓRIO =================
 \section{Referências de Arquivos no Repositório}
+\label{sec:referencias}
 
-Todos os códigos-fonte, scripts de automação, logs de execução e gráficos apresentados neste relatório encontram-se disponíveis no repositório oficial do trabalho:\\
+Todos os códigos-fonte comentados, scripts de automação, logs e gráficos dos 8 cenários estão disponíveis no repositório público do GitHub:\\
 \url{https://github.com/vivendo88/Tarefa-2-SDN}
 
 \begin{itemize}
-    \item \texttt{topo\_discover.py}: Controlador SDN Ryu (OpenFlow~1.3) com manutenção dinâmica do grafo \texttt{nx.DiGraph}, roteamento OSPF e ECMP (\texttt{find\_route}, \texttt{get\_route\_\allowbreak{}ecmp}), instalação proativa de fluxos (\texttt{install\_path}, \texttt{add\_flow}) e tolerância a falhas (\texttt{\_port\_status\_handler}, \texttt{\_clear\_routing\_flows}).
-    \item \texttt{topologies.py}: Definições programáticas das topologias \textbf{Torus $3\times 3$} (\texttt{TorusTopo}) e \textbf{Spine-Leaf} (\texttt{SpineLeafTopo}) para o Mininet.
-    \item \texttt{fctmain.py}: Orquestrador unificado dos Experimentos~1 (FCT clássico) e~2 (injeção de falhas de enlace), com configuração de enlaces de 10~Mbps (\texttt{TCLink}), desativação de IPv6, \texttt{pingAll()}, captura via \texttt{bwm-ng} e estresse TCP todos-para-todos com \texttt{iperf}.
-    \item \texttt{plot\_results.py}: Script analítico em Python/Matplotlib responsável pela agregação dos CSVs do \texttt{bwm-ng} e geração dos 8 gráficos de Vazão vs.\ Tempo e do gráfico comparativo de FCT em \texttt{graficos/}.
-    \item \texttt{run\_test\_battery.sh} e \texttt{install.sh}: Scripts de automação da bateria completa dos 8 cenários e provisionamento do ambiente (Mininet, OVS, Iperf, Bwm-ng e ambiente virtual Python~3.9 com Ryu~4.34).
-    \item \texttt{logs/} e \texttt{graficos/}: Diretórios contendo todos os logs do Mininet (\texttt{mininet\_*.log}), logs do controlador Ryu (\texttt{ryu\_*.log}), séries temporais (\texttt{bwm\_*.csv}), resultados consolidados (\texttt{fct\_results.csv}) e os 9 gráficos PNG incorporados neste relatório.
+    \item \texttt{topo\_discover.py}: controlador Ryu (OpenFlow~1.3) com grafo \texttt{nx.DiGraph}, \texttt{get\_route\_\allowbreak{}ecmp}, \texttt{find\_route}, \texttt{install\_path}, \texttt{add\_flow} e tratamento de \texttt{EventOFPPortStatus} + \texttt{OFPFC\_DELETE}.
+    \item \texttt{topologies.py}: definição das topologias Torus $3\times 3$ (\texttt{TorusTopo}) e Spine-Leaf (\texttt{SpineLeafTopo}).
+    \item \texttt{fctmain.py}: script Mininet unificado dos Experimentos~1 e~2 (\texttt{--topology}, \texttt{--routing}, \texttt{--exp}), com IPv6 desabilitado, \texttt{net.pingAll()}, \texttt{bwm-ng}, \texttt{iperf} todos-para-todos (\SI{5}{\MB}) e injeção de falha via \texttt{net.configLinkStatus()}.
+    \item \texttt{plot\_results.py}: geração dos 8 gráficos de linha ``Vazão vs.\ Tempo'' e do gráfico de barras de FCT em \texttt{graficos/}.
+    \item \texttt{run\_test\_battery.sh}, \texttt{logs/} e \texttt{graficos/}: script da bateria completa dos 8 cenários, arquivos CSV/logs gerados e os 9 gráficos PNG incorporados nesse relatório.
 \end{itemize}
 
 \end{document}
