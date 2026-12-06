@@ -2,3 +2,21 @@ __pycache__/
 *.py[cod]
 .venv/
 .routing_mode
+
+# Dev Container
+.devcontainer/
+
+# LaTeX build artifacts
+*.aux
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*.xdv
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+_minted*/
+/*.log
